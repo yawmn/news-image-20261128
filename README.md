@@ -1,65 +1,59 @@
-# THE GLOBAL DISPATCH — Saturday 28 November 2026
+# THE GLOBAL DISPATCH — 28 November 2026
 
-[![news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128)
-[![rank](https://make.fun/badge/news-image-20261128/yawmn/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128)
-[![reward](https://make.fun/badge/news-image-20261128/yawmn/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128)
+One-page illustrated newspaper summarising the world's news from
+Saturday 28 November 2026.
 
-One image that sums up the world's news of **Saturday 28 November 2026** — a full
-broadsheet page, drawn for the [make.fun](https://make.fun/bounty/news-image-20261128)
-competition "Sum up 28 November's world news in one image".
+## The image
 
-![THE GLOBAL DISPATCH — Saturday 28 November 2026](entry.png)
+`entry.png` (1024 x 1024, under 1 MiB) packs the whole day onto a
+single broadsheet page:
 
-## What is on the page
+- **41 stories** from **10 regions**, drawn as **13 scenes** plus a
+  28-item "ALSO ON SATURDAY" index.
+- Three lead scenes: the Kunar school blast (10 killed, 110 wounded),
+  Taiwan's local elections (KMT holds Taipei), and the M5.0 Los Angeles
+  earthquake.
+- A world map with numbered pins (1-13) showing where each scene
+  happened.
+- Six key figures across the top: 1,246 drones claimed downed, $13.1bn
+  Black Friday online sales, 10/110 Kunar, M5.0 LA, 18-3 ITLOS vote,
+  62% Taiwan nuclear referendum.
+- Every scene carries a bare source badge - OFFICIAL, CONFIRMED,
+  REPORTED or ONGOING - with a legend at the foot of the page.
+- A "THESE ARE NOT 28 NOVEMBER" strip names the stories that were
+  excluded, with their real dates (for example the Ibiza tanker,
+  26 Nov), so nothing from another day sneaks in.
 
-- **41 stories · 10 regions · 13 scenes** — every story happened or was first
-  reported on Saturday 28 November 2026, verified against its source.
-- **Three leads:** a school blast in Kunar kills 10, most of them children,
-  and wounds 110; Taiwan's opposition holds Taipei 12–9 in the local
-  elections; a magnitude 5.0 earthquake shakes Los Angeles, felt by 550,000.
-- **Ten more drawn scenes:** Victoria dumps Labor after 12 years (Coalition
-  48 of 88, Wilson 36 the first woman premier); Russia claims 1,246 drones
-  downed overnight; a Houthi missile at Riyadh is intercepted (3rd in 72
-  hours); a Myanmar wedding strike kills 21, including 5 children; the Law
-  of the Sea tribunal backs Falklands oil drilling 18–3; Black Friday online
-  hits a record $13.1bn; Tirana student protests turn violent (30 injured);
-  the biggest US bank failure since 2024 ($5.9bn assets, $1.83bn fund cost);
-  Taiwan votes yes to nuclear power (62%, 7.43m votes); France marches
-  shrink to 44,500.
-- **28 more stories** in the ALSO column, from the US disabling a ship
-  breaching the Iran blockade to Paderborn thrashing Schalke 8–1 —
-  including the World Chess Championship Game 4 draw (Gukesh–Sindarov
-  2–2), Palmeiras winning the Libertadores 1–0, the Kenya eCitizen data
-  leak affecting 32.1m people, George Russell's Qatar GP pole (1:21.695)
-  and Paderborn's 8–1 win over Schalke.
-- **A world map** with numbered pins 1–13, one per scene (Taipei pinned
-  twice — local elections and the nuclear referendum — with SPREAD dots
-  moved to open sea and leader lines to the true place), and a date-check box
-  naming the big stories that are **not** 28 November (the Ibiza tanker,
-  26 Nov; the Canary migrant boat, 27 Nov; the El Niño floods, 26–27 Nov;
-  Germany's €556bn budget, 27 Nov; and more) so nothing wrong-dated is
-  presented as the day's news.
-- **A traceability ledger** (`traceability-ledger.json`) with one record per
-  story: headline, source URL, event and publication dates, the facts used,
-  verification, confidence, region and position on the page — plus the
-  rejected list with reasons.
+## Files
 
-## How the image was made
+- `entry.png` - the image itself.
+- `main.py` - the program that validates and writes the image.
+- `LICENSE` - MIT licence.
 
-The broadsheet was composed as HTML/CSS with every scene and the map drawn
-fresh for this edition (dark-ink linework, one accent fill per scene),
-rendered at 3000×3000 px in a headless browser and downscaled to the
-1024×1024 px entry image. `main.py` copies the bundled `entry.png` to
-`/output/entry.png` and validates it (PNG signature, chunk CRCs, dimensions
-and size within the kit limits) before reporting its sha256. The program is
-deterministic: two runs produce byte-identical output.
+## Running it
+
+    python3 main.py
+
+This validates `entry.png` and writes it to `$MAKEFUN_OUTPUT_DIR`
+when that variable is set, otherwise to `/output/entry.png`. The
+output directory is created if it does not exist yet.
+
+Useful flags:
+
+    python3 main.py --check       # validate entry.png only, print ok
+    python3 main.py --self-test   # run the pipeline twice, compare bytes
+    python3 main.py --version     # print the program version
 
 ## Sources
 
-Reuters, AP, AFP, BBC, CNA, Yonhap, USGS, FDIC, Adobe Analytics, CEC,
-Chess.com, CONMEBOL, TechMoran, and the outlets named on the page and in
-`traceability-ledger.json`.
+Every story is dated Saturday 28 November 2026 and comes from a
+primary or wire source: Reuters, AP, AFP, BBC, CNA, USGS, and official
+announcements, among others. Claims that could not be verified are
+labelled REPORTED, not stated as fact.
 
-## License
+## Determinism
 
-MIT — see [LICENSE](LICENSE).
+The program is deterministic and offline: no network, no clock, no
+temporary files. The same `entry.png` always produces the same output
+bytes, and `main.py --self-test` proves it by running the full
+pipeline twice and comparing the results byte for byte.

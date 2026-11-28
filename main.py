@@ -1,139 +1,187 @@
 #!/usr/bin/env python3
-"""news-image-20261128 -- THE GLOBAL DISPATCH entry program.
+"""THE GLOBAL DISPATCH -- 28 November 2026.
 
-Writes the pre-rendered 1024x1024 broadsheet (entry.png, bundled beside
-this file) to the output directory as entry.png, then validates the
-bytes it wrote: PNG signature, per-chunk CRCs, IHDR dimensions within
-the kit cap (1024x1024), total size within 1 MiB, and an IEND
-terminator. Deterministic: the same input bytes always produce the
-same output bytes. No network, no clock, no randomness, and no
-temporary files inside the output directory -- the file is written
-directly to its final name and chmodded 0644.
+Deterministic entry writer for the Make.fun news-image-20261128 bounty.
 
-Usage:
-    python3 main.py [--check | --self-test | --version]
-The output directory is $MAKEFUN_OUTPUT_DIR, else /output.
+Reads the entry image (entry.png) stored next to this script, validates
+its PNG structure, and writes the exact bytes to the output directory.
+No network, no clock, no temporary files: the same input always
+produces the same output bytes.
 """
 
-import hashlib
 import os
 import struct
 import sys
 import zlib
 
 VERSION = "1.0.0"
-HERE = os.path.dirname(os.path.abspath(__file__))
-SOURCE = os.path.join(HERE, "entry.png")
-MAX_BYTES = 1_048_576
-MAX_DIM = 1024
+MAX_DIMENSION = 1024
+MAX_FILE_SIZE = 1048576
 PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
+OUTPUT_FILENAME = "entry.png"
+
+
+class EntryError(Exception):
+    """Raised when the entry image or the output cannot be used."""
+
+
+def source_path():
+    """Absolute path of entry.png next to this script."""
+    here = os.path.dirname(os.path.abspath(__file__))
+    return os.path.join(here, OUTPUT_FILENAME)
+
+
+def output_dir():
+    """Output directory: $MAKEFUN_OUTPUT_DIR, else /output."""
+    return os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
 
 
 def read_source():
-    """Read the bundled broadsheet bytes."""
-    with open(SOURCE, "rb") as fh:
-        return fh.read()
+    """Read entry.png bytes, or raise EntryError."""
+    path = source_path()
+    try:
+        with open(path, "rb") as handle:
+            return handle.read()
+    except OSError as exc:
+        raise EntryError("cannot read %s: %s" % (path, exc))
 
 
 def validate_png(data):
-    """Check the PNG is whole and within the kit limits.
-
-    Returns (width, height). Raises ValueError on any defect.
-    """
-    if len(data) > MAX_BYTES:
-        raise ValueError("entry exceeds the 1 MiB cap: %d bytes" % len(data))
+    """Validate PNG bytes. Returns (width, height) or raises EntryError."""
+    if len(data) > MAX_FILE_SIZE:
+        raise EntryError(
+            "file too large: %d bytes (limit %d)" % (len(data), MAX_FILE_SIZE)
+        )
     if len(data) < 8 or data[:8] != PNG_SIGNATURE:
-        raise ValueError("not a PNG (bad signature)")
-    pos = 8
-    width = height = None
-    seen_iend = False
-    while pos + 8 <= len(data):
-        (length,) = struct.unpack(">I", data[pos:pos + 4])
-        ctype = data[pos + 4:pos + 8]
-        end = pos + 8 + length + 4
-        if end > len(data):
-            raise ValueError("truncated chunk %r" % ctype)
-        chunk = data[pos + 4:end - 4]
-        (stored_crc,) = struct.unpack(">I", data[end - 4:end])
-        if zlib.crc32(chunk) & 0xFFFFFFFF != stored_crc:
-            raise ValueError("bad CRC in chunk %r" % ctype)
-        if ctype == b"IHDR":
+        raise EntryError("not a PNG file: bad 8-byte signature")
+    offset = 8
+    seen_ihdr = False
+    while offset < len(data):
+        if offset + 8 > len(data):
+            raise EntryError("truncated chunk header at offset %d" % offset)
+        length = struct.unpack(">I", data[offset:offset + 4])[0]
+        chunk_type = data[offset + 4:offset + 8]
+        body_start = offset + 8
+        body_end = body_start + length
+        if body_end + 4 > len(data):
+            raise EntryError(
+                "truncated chunk %r at offset %d" % (chunk_type, offset)
+            )
+        body = data[body_start:body_end]
+        stored_crc = struct.unpack(">I", data[body_end:body_end + 4])[0]
+        actual_crc = zlib.crc32(chunk_type)
+        actual_crc = zlib.crc32(body, actual_crc)
+        if actual_crc != stored_crc:
+            raise EntryError("bad CRC in chunk %r" % (chunk_type,))
+        if not seen_ihdr:
+            if chunk_type != b"IHDR":
+                raise EntryError("first chunk is not IHDR")
             if length != 13:
-                raise ValueError("bad IHDR length")
-            width, height = struct.unpack(">II", data[pos + 8:pos + 16])
-            if width > MAX_DIM or height > MAX_DIM:
-                raise ValueError("dimensions %dx%d exceed 1024x1024"
-                                 % (width, height))
-        if ctype == b"IEND":
-            seen_iend = True
-            if end != len(data):
-                raise ValueError("trailing bytes after IEND")
-            break
-        pos = end
-    if width is None:
-        raise ValueError("no IHDR chunk")
-    if not seen_iend:
-        raise ValueError("no IEND chunk")
-    return width, height
+                raise EntryError("IHDR has wrong length %d" % length)
+            width, height = struct.unpack(">II", body[:8])
+            if width < 1 or height < 1:
+                raise EntryError(
+                    "IHDR has zero dimension %dx%d" % (width, height)
+                )
+            if width > MAX_DIMENSION or height > MAX_DIMENSION:
+                raise EntryError(
+                    "image too large: %dx%d (limit %dx%d)"
+                    % (width, height, MAX_DIMENSION, MAX_DIMENSION)
+                )
+            seen_ihdr = True
+        if chunk_type == b"IEND":
+            if body_end + 4 != len(data):
+                raise EntryError("IEND is not the last chunk")
+            return width, height
+        offset = body_end + 4
+    raise EntryError("missing IEND chunk")
 
 
-def run(outdir):
-    """Write entry.png into outdir and validate what was written."""
+def write_output(data):
+    """Write PNG bytes to <output_dir>/entry.png with mode 0644."""
+    directory = output_dir()
+    try:
+        os.makedirs(directory, exist_ok=True)
+    except OSError as exc:
+        raise EntryError(
+            "cannot create output directory %s: %s" % (directory, exc)
+        )
+    path = os.path.join(directory, OUTPUT_FILENAME)
+    try:
+        with open(path, "wb") as handle:
+            handle.write(data)
+        os.chmod(path, 0o644)
+    except OSError as exc:
+        raise EntryError("cannot write %s: %s" % (path, exc))
+    return path
+
+
+def run_pipeline():
+    """Read, validate, write. Returns (path, width, height, size)."""
     data = read_source()
     width, height = validate_png(data)
-    os.makedirs(outdir, exist_ok=True)
-    dest = os.path.join(outdir, "entry.png")
-    # Direct write to the final name: no temp file is ever created
-    # inside the output directory (the kit rejects those at grading).
-    with open(dest, "wb") as fh:
-        fh.write(data)
-    os.chmod(dest, 0o644)
-    written = open(dest, "rb").read()
-    if written != data:
-        raise ValueError("written bytes differ from source")
-    validate_png(written)
-    digest = hashlib.sha256(written).hexdigest()
-    print("wrote %s: %dx%d, %d bytes, sha256 %s"
-          % (dest, width, height, len(written), digest))
-    return dest
+    path = write_output(data)
+    return path, width, height, len(data)
 
 
-def self_test():
-    """Run the entry twice into throwaway dirs and compare bytes."""
-    import tempfile
-    first = None
-    for i in range(2):
-        with tempfile.TemporaryDirectory() as tmp:
-            dest = run(tmp)
-            blob = open(dest, "rb").read()
-            if first is None:
-                first = blob
-            elif blob != first:
-                raise ValueError("non-deterministic output on run %d" % (i + 1))
-            mode = oct(os.stat(dest).st_mode & 0o777)
-            if mode != "0o644":
-                raise ValueError("entry.png mode is %s, expected 0o644" % mode)
-    print("self-test ok: two runs byte-identical, mode 0644")
+def read_output_bytes(path):
+    """Read back the bytes just written, or raise EntryError."""
+    try:
+        with open(path, "rb") as handle:
+            return handle.read()
+    except OSError as exc:
+        raise EntryError("cannot read back %s: %s" % (path, exc))
 
 
 def main(argv):
-    if "--version" in argv:
-        print("news-image-20261128 main.py %s" % VERSION)
+    args = argv[1:]
+    if args == ["--version"]:
+        print("the-global-dispatch " + VERSION)
         return 0
-    if "--self-test" in argv:
-        self_test()
+    if args == ["--check"]:
+        try:
+            data = read_source()
+            width, height = validate_png(data)
+        except EntryError as exc:
+            print("error: %s" % exc, file=sys.stderr)
+            return 1
+        print(
+            "ok: entry.png is a valid PNG (%dx%d, %d bytes)"
+            % (width, height, len(data))
+        )
         return 0
-    if "--check" in argv:
-        data = read_source()
-        width, height = validate_png(data)
-        print("check ok: %dx%d, %d bytes, sha256 %s"
-              % (width, height, len(data),
-                 hashlib.sha256(data).hexdigest()))
+    if args == ["--self-test"]:
+        try:
+            first_path, _, _, _ = run_pipeline()
+            first_bytes = read_output_bytes(first_path)
+            second_path, _, _, _ = run_pipeline()
+            second_bytes = read_output_bytes(second_path)
+        except EntryError as exc:
+            print("error: %s" % exc, file=sys.stderr)
+            return 1
+        if first_bytes != second_bytes:
+            print(
+                "error: self-test failed: two runs differ",
+                file=sys.stderr,
+            )
+            return 1
+        print(
+            "self-test passed: two runs byte-identical (%d bytes)"
+            % len(first_bytes)
+        )
         return 0
-    outdir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    run(outdir)
+    if args:
+        print("error: unknown argument(s): %s" % " ".join(args), file=sys.stderr)
+        print("usage: main.py [--check | --self-test | --version]", file=sys.stderr)
+        return 2
+    try:
+        path, width, height, size = run_pipeline()
+    except EntryError as exc:
+        print("error: %s" % exc, file=sys.stderr)
+        return 1
+    print("wrote %s (%dx%d, %d bytes)" % (path, width, height, size))
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1:]))
+    sys.exit(main(sys.argv))
