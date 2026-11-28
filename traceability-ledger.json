@@ -1,0 +1,1083 @@
+{
+ "bounty": "news-image-20261128",
+ "bounty_url": "https://make.fun/bounty/news-image-20261128",
+ "date": "2026-11-28",
+ "frozen": true,
+ "frozen_note": "Frozen 29 Nov 2026 after strict date-gate audit (19 DATE cuts, 2 scene swaps) plus 12 refill stories added as recorded swaps (ids 45-56, strict gate, direct URLs). Total 24 -> 36 stories, 10 regions. Refill note: region counts recomputed by script; refill report claimed N. America 4 — actual is 3 (R-01, R-03, R-12); script total governs.",
+ "rejected": [
+  {
+   "detail": "Event early hours Thu 26 Nov (Reuters 26 Nov); oneturn digest re-reported as 28 Nov. Demoted from included #21 this ledger; see swaps. Verified against 27 Nov draft stories.md line 15 and its DATE CHECK strip.",
+   "headline": "Ibiza tanker Med Emre capsizes (7,000t diesel, 1 dead)",
+   "reason": "DATE"
+  },
+  {
+   "detail": "Voted Fri 27 Nov 2026 (DW/Reuters 27 Nov). Re-reported 28 Nov.",
+   "headline": "Germany Bundestag passes EUR 556bn 2027 budget, 317–260",
+   "reason": "DATE"
+  },
+  {
+   "detail": "Verdict delivered Fri 27 Nov in Mombasa (Al Jazeera video dated 27 Nov; TBS: 'on Friday'). Re-reported 28 Nov.",
+   "headline": "Kenya: Paul Mackenzie convicted of manslaughter of 123 followers",
+   "reason": "DATE"
+  },
+  {
+   "detail": "Judgment delivered Fri 27 Nov 2026 (2026 SCC 41). Re-reported 28 Nov.",
+   "headline": "Canada Supreme Court largely upholds Quebec Bill 21",
+   "reason": "DATE"
+  },
+  {
+   "detail": "Board filed Fri 27 Nov, all flights cancelled; Reuters 27 Nov. Re-reported 28 Nov.",
+   "headline": "Norse Atlantic Airways files for bankruptcy",
+   "reason": "DATE"
+  },
+  {
+   "detail": "Decision Fri 27 Nov. Re-reported 28 Nov.",
+   "headline": "S&P cuts France outlook to negative (A+ kept)",
+   "reason": "DATE"
+  },
+  {
+   "detail": "Special summit ended Fri 27 Nov (Costa: 'We didn't reach an agreement'); 24 of 27 backed the loan. Re-reported 28 Nov.",
+   "headline": "EU leaders fail to agree 2028–2034 budget / EUR 45bn Ukraine loan blocked",
+   "reason": "DATE"
+  },
+  {
+   "detail": "Insertion burn 21 Nov, capture confirmed 22–23 Nov; only 'updated 28 Nov' in aggregators. NOT a 28 Nov event.",
+   "headline": "BepiColombo enters Mercury orbit",
+   "reason": "DATE"
+  },
+  {
+   "detail": "Attack Thu 26 Nov; Italy/Kuwait statements 26–27 Nov. The 28 Nov angle (UN SG condemnation) is not a separate 28 Nov event with its own verified wire.",
+   "headline": "Iranian-made drone kills 2 Italians in Kuwait",
+   "reason": "DATE"
+  },
+  {
+   "detail": "Confirmed 23–25 Nov; still down 28 Nov, but first reported earlier. NOT new on 28 Nov.",
+   "headline": "UK Dept for Work and Pensions cyberattack",
+   "reason": "DATE"
+  },
+  {
+   "detail": "First reported 24 Nov; only carried in 28 Nov digests.",
+   "headline": "Denisovan remains / unknown archaic lineage found in southern China",
+   "reason": "DATE"
+  },
+  {
+   "detail": "Postponement was 26–27 Nov (storms); ONLY the Saturday do-over (#43) is a 28 Nov event.",
+   "headline": "Macy's Thanksgiving parade postponed",
+   "reason": "DATE"
+  },
+  {
+   "detail": "Congress voted Thursday 27 Nov (AP).",
+   "headline": "Argentina bans central bank printing money",
+   "reason": "DATE"
+  },
+  {
+   "detail": "Figures released Wednesday 26 Nov (NYT). NOT 28 Nov.",
+   "headline": "US GDP 4.3% annualised (Jun–Sep)",
+   "reason": "DATE"
+  },
+  {
+   "detail": "No verified 28 Nov wire detail in hand; cut rather than invent.",
+   "headline": "Trump calls US GDP figures into question / 'Trump GDP' item in digests",
+   "reason": "CUT"
+  },
+  {
+   "detail": "Single-source, scope unverified; cut.",
+   "headline": "Unclassified CIA system breached (AP source)",
+   "reason": "CUT"
+  },
+  {
+   "detail": "All appeared only in 28 Nov briefs/digests with thin single-source backing — cut to keep the ledger at verifiable items; may be re-added only with a direct wire/national URL.",
+   "headline": "Senegal Sonko asks president to dissolve assembly; Mali JNIM blockade of Tonka; Côte d'Ivoire 234 released; Thailand arsenic 30x in Mae Sai; Gabon 200 vaccination sites",
+   "reason": "CUT"
+  },
+  {
+   "detail": "Appeared TWICE in oneturn's 28 Nov list (Peru entry + Ecuador entry): same event, ONE slot (#19).",
+   "headline": "El Niño floods Peru+Ecuador (duplicate listing)",
+   "reason": "MERGE/DUP"
+  },
+  {
+   "detail": "Appeared twice in oneturn: same event, ONE slot (#38).",
+   "headline": "Costa Rica bars Francesca Albanese (duplicate listing)",
+   "reason": "MERGE/DUP"
+  },
+  {
+   "detail": "Morning toll, superseded same day by updated wire '10 dead / 110 wounded' — see #1; NOT a second story.",
+   "headline": "Kunar 'kills 7' (morning toll)",
+   "reason": "MERGE"
+  },
+  {
+   "detail": "Kept as TWO slots (#2, #3) because they are two distinct ballots (local offices vs national referendum) with distinct results — NOT a rewording.",
+   "headline": "Taiwan local elections vs nuclear referendum",
+   "reason": "MERGE"
+  },
+  {
+   "detail": "Different places, different dates (Thu 26 vs Sat 28), different tolls — two slots, NOT a duplicate.",
+   "headline": "Myanmar school strike (#11) vs wedding strike (#10)",
+   "reason": "MERGE"
+  },
+  {
+   "detail": "Contradicts AP/BBC/CNN (10); no corroboration; do NOT use.",
+   "headline": "'25 students killed in Kunar' (Today.az citing Hasht-e Subh)",
+   "reason": "UNVERIFIED"
+  },
+  {
+   "detail": "Used ONLY as a labelled claim (#6, REPORTED); do not present it as a confirmed fact anywhere in the image.",
+   "headline": "Russia's 1,246-drone figure as a confirmed fact",
+   "reason": "UNVERIFIED"
+  },
+  {
+   "detail": "ELECTION landslide (Labor routed, see #4), NOT a geological landslide. No landslide (geological) occurred in Victoria on 28 Nov.",
+   "headline": "'Victoria landslide' (@crisp-gecko-23)",
+   "reason": "CLARIFY"
+  },
+  {
+   "id": 15,
+   "headline": "UK energy bills to rise 26%",
+   "reason": "DATE",
+   "detail": "DATE — Ofgem announced the 26% price-cap rise Wed 25 Nov; oneturn carries the same story 25 Nov. 28 Nov entry is a re-report, not a first report.",
+   "source_url": "https://oneturn.news/day/2026-11-28/"
+  },
+  {
+   "id": 19,
+   "headline": "El Niño floods hit Peru, Ecuador",
+   "reason": "DATE",
+   "detail": "DATE — El Niño rains began Thu 26 Nov; Piura flooding + Ecuador SNGR toll (34 dead, 47,000 affected) reported Fri 27 Nov (Al Jazeera/Anadolu 27 Nov headline). Verified fresh by coordinator 29 Nov via search (Reuters/Al Jazeera Friday reports). Demoted from scene 12; scene 12 reassigned to #3 Taiwan nuclear.",
+   "source_url": "https://jamaicainquirer.com/el-nino-linked-deluges-flood-cities-in-peru-ecuador/"
+  },
+  {
+   "id": 20,
+   "headline": "Eight dead on Canary migrant boat",
+   "reason": "DATE",
+   "detail": "DATE — Spanish maritime rescue reported the rescue Fri 27 Nov (Reuters 'MADRID, Nov 27'; Al Jazeera published 27 Nov). Verified fresh by coordinator 29 Nov via search. Demoted from scene 10; scene 10 reassigned to #33 Tirana.",
+   "source_url": "https://www.theenergytribune.com/world/2026/11/28/261403"
+  },
+  {
+   "id": 22,
+   "headline": "Zelensky questions Trump-Putin friendship",
+   "reason": "DATE",
+   "detail": "DATE — BBC interview broadcast Fri 27 Nov (Reuters Nov 27; TBS 27 Nov 10:20).",
+   "source_url": "https://oneturn.news/day/2026-11-28/"
+  },
+  {
+   "id": 25,
+   "headline": "Uganda starts first mRNA Ebola trial",
+   "reason": "DATE",
+   "detail": "DATE — Uganda mRNA Ebola trial announced Fri 27 Nov (Reuters KAMPALA, Nov 27).",
+   "source_url": "https://www.cnbc.africa/2026/uganda-launches-africas-first-trial-of-an-mrna-bundibugyo-ebola-vaccine"
+  },
+  {
+   "id": 26,
+   "headline": "Uganda to pull troops from Lubero",
+   "reason": "DATE",
+   "detail": "DATE — UPDF withdrawal statement issued Fri 27 Nov.",
+   "source_url": "https://thevoicenewsmagazine.com/uganda-to-withdraw-troops-from-dr-congo-town-after-army-chiefs-threat-sparks-row/"
+  },
+  {
+   "id": 27,
+   "headline": "Guinea-Bissau junta delays vote to 2028",
+   "reason": "DATE",
+   "detail": "DATE — Decree delaying elections issued Thu 26 Nov (AP Bissau, 26 Nov).",
+   "source_url": "https://www.lapost.com/content/guinea-bissau-s-military-junta-postpones-elections-until-2028-extending-its-rule-by-two-years"
+  },
+  {
+   "id": 28,
+   "headline": "India revives seats and quota bill",
+   "reason": "DATE",
+   "detail": "DATE — Cabinet cleared the package Fri 27 Nov; the substantive event is 27 Nov (Modi's Sat 28 Nov vow restates it, no separate verified wire in hand).",
+   "source_url": "https://www.thedailyjagran.com/india/news/delimitation-second-bill-2026-50-percent-lok-sabha-seat-increase-womens-quota-special-parliament-session-10337921"
+  },
+  {
+   "id": 29,
+   "headline": "North Korea hackers launder $6.3bn crypto",
+   "reason": "DATE",
+   "detail": "DATE — FBI attributed the 29 Oct $6.3bn Binance theft 31 Oct; Elliptic memecoin-laundering report 9 Nov. No distinct 28 Nov first report; 28 Nov piece is a follow-up.",
+   "source_url": "https://cryptobriefing.com/thorchain-north-korea-binance-hack-laundering/"
+  },
+  {
+   "id": 31,
+   "headline": "Shanghai stocks jump 3.7%",
+   "reason": "DATE",
+   "detail": "DATE — Rally was the Fri 27 Nov close (Beijing market-support pledge); 28 Nov pieces (incl. Tekedia 28 Nov 00:40Z) re-report Friday's close.",
+   "source_url": "https://www.tekedia.com/chinese-stocks-surge-as-beijing-signals-bigger-role-for-state-investors-to-stabilize-market/"
+  },
+  {
+   "id": 32,
+   "headline": "Estonia to close Russia border",
+   "reason": "DATE",
+   "detail": "DATE — Closure decision announced 15 Nov (FM Tsahkna); 28 Nov angle is pre-deadline queues + a Fri 27 Nov drone alert, not a 28 Nov event.",
+   "source_url": "https://brusselsreporter.com/europe/2026/estonia-close-all-five-road/"
+  },
+  {
+   "id": 34,
+   "headline": "Putin unveils nuclear-powered submarine",
+   "reason": "DATE",
+   "detail": "DATE — Submarine commissioning ceremony Fri 27 Nov (Sevmash, Severodvinsk).",
+   "source_url": "https://www.theenergytribune.com/world/2026/11/28/261405"
+  },
+  {
+   "id": 35,
+   "headline": "Venezuela to repeal opposition ban",
+   "reason": "DATE",
+   "detail": "DATE — Repeal announced Thu 26 Nov (Insight International 26 Nov).",
+   "source_url": "https://theinsightinternational.com/venezuela-to-repeal-simon-bolivar-law-barring-opposition-from-office-november-26/"
+  },
+  {
+   "id": 36,
+   "headline": "Lula picks banker as finance minister",
+   "reason": "DATE",
+   "detail": "DATE — Lula named Trabuco Thu 26 Nov (confirmed late Fri 27 Nov). Figure conflict also noted: digest '-1.65%' unverified vs real strengthening ~4% on 27 Nov.",
+   "source_url": "https://oneturn.news/day/2026-11-28/"
+  },
+  {
+   "id": 37,
+   "headline": "Mexico files complaint over DEA tips",
+   "reason": "DATE",
+   "detail": "DATE — Complaint announced Fri 27 Nov; DEA tip lines announced Wed 25 Nov.",
+   "source_url": "https://foxnews.com/us/mexico-president-claudia-sheinbaum-protests-new-dea-tip-line-reporting-criminals-corrupt-officials"
+  },
+  {
+   "id": 39,
+   "headline": "WHO says measles progress stalled",
+   "reason": "DATE",
+   "detail": "DATE — WHO measles report released Fri 27 Nov (presser 25 Nov; Global Issues URL dated 27 Nov).",
+   "source_url": "https://www.globalissues.org/news/2026/11/27/44712"
+  },
+  {
+   "id": 40,
+   "headline": "UN warns hunger deepens in 16 nations",
+   "reason": "DATE",
+   "detail": "DATE — FAO/WFP Hunger Hotspots report released Fri 27 Nov (Reuters ROME, Nov 27).",
+   "source_url": "https://srnnews.com/un-warns-famine-risks-rising-as-hunger-hotspots-increase/"
+  },
+  {
+   "id": 41,
+   "headline": "US Air Force cloud platform hacked",
+   "reason": "DATE",
+   "detail": "DATE — Underlying Reuters exclusive dated Fri 27 Nov 06:01 EST (Cloud One breach).",
+   "source_url": "https://oneturn.news/day/2026-11-28/"
+  },
+  {
+   "id": 42,
+   "headline": "OpenAI countersues Apple",
+   "reason": "DATE",
+   "detail": "DATE — Countersuit filed Fri 27 Nov (CNN URL dated 2026/11/27).",
+   "source_url": "https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit?cid=external-feeds_iluminar_meta"
+  }
+ ],
+ "rollup": {
+  "regions": {
+   "Africa": 1,
+   "E. Asia": 4,
+   "E. Europe": 2,
+   "Latin Am.": 3,
+   "Middle East": 7,
+   "N. America": 7,
+   "S. Asia": 2,
+   "SE Asia": 4,
+   "W. Europe": 5,
+   "World": 1
+  },
+  "total_stories": 36,
+  "region_count": 10,
+  "scenes": 13
+ },
+ "scene_note": "13 scenes in order: 1 Kunar, 2 Taiwan elections, 3 LA quake (#5), 4 Victoria (#4), 5 drones claim (#6), 6 Riyadh (#8), 7 Myanmar wedding (#10), 8 Falklands (#12), 9 Black Friday (#16), 10 Tirana protests (#33 — replaces demoted #20 Canary), 11 bank failure (#17), 12 Taiwan nuclear (#3 — replaces demoted #19 floods; second Taipei pin, SPREAD with pin 2), 13 France marches (#14).",
+ "scenes": [
+  1,
+  2,
+  5,
+  4,
+  6,
+  8,
+  10,
+  12,
+  16,
+  33,
+  17,
+  3,
+  14
+ ],
+ "source_families": {
+  "families": [
+   "digest",
+   "national",
+   "primary",
+   "specialist",
+   "wire"
+  ],
+  "counts": {
+   "wire": 20,
+   "national": 7,
+   "primary": 5,
+   "digest": 2,
+   "specialist": 2
+  },
+  "distinct": 5
+ },
+ "stories": [
+  {
+   "confidence": "OFFICIAL",
+   "event_date": "2026-11-28",
+   "facts": "An explosion at a mining-explosives depot beside Shagai Middle School in Andar Ser, Asadabad, Kunar, killed 10 people and wounded 110, most of them children, at about 10:00 local on Saturday. Taliban officials blame negligence at the depot, not an attack.",
+   "headline": "School blast kills 10 children",
+   "id": 1,
+   "image_location": "Asadabad, Kunar, Afghanistan",
+   "pub_date": "2026-11-28",
+   "region": "S. Asia",
+   "scene": 1,
+   "source_family": "wire",
+   "source_url": "https://www.krvs.org/npr-news/2026-11-28/an-explosion-at-a-school-in-eastern-afghanistan-kills-10-wounds-110",
+   "verification": "LEAD — date-gated explicitly: event 2026-11-28 AND 10 dead / 110 wounded from the updated AP wire (KRVS, 28 Nov), superseding the morning wire toll of 7 killed / 90+ wounded; corroborated by BBC ('At least 10 students killed and 110 injured', Taliban interior ministry spokesman) and CNN ('At least 10 killed and more than 110 injured'). Outlier claim of 25 killed (Today.az citing Hasht-e Subh) NOT corroborated — rejected as UNVERIFIED."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-28",
+   "facts": "The Kuomintang (KMT) held Taipei, New Taipei and Taoyuan and is set to hold 12 of 22 mayor/county posts in Saturday's nine-in-one local elections. The ruling DPP rose from 5 to 9 posts and took Taichung, ending 8 years of KMT rule there. Taipei mayor Chiang Wan-an won about 53.7% against Puma Shen's 45.7%.",
+   "headline": "Taiwan opposition holds Taipei",
+   "id": 2,
+   "image_location": "Taipei, Taiwan",
+   "pub_date": "2026-11-28",
+   "region": "E. Asia",
+   "scene": 2,
+   "source_family": "national",
+   "source_url": "https://todaynewsbrief.com/article/politics-taiwan-local-elections-kmt-12-dpp-9-nuclear-referendum-passes",
+   "verification": "CEC preliminary tallies via CNA (Focus Taiwan), as carried by Today News Brief (28 Nov). Note: the later final count (CEC, 29 Nov 00:20 Taiwan time) showed KMT 11 / DPP 10 / independent 1 — the ledger uses the 28 Nov preliminary figures (12/9) as reported on the day; figures are preliminary until the CEC certifies them on 4 Dec."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-28",
+   "facts": "Voters approved Referendum Case 22 to drop the 'nuclear-free homeland' policy, with about 62% voting yes — roughly 7,429,306 yes to 4,554,665 no in preliminary CEC counts, above the ~5m-vote threshold. No reactor restarts automatically; safety reviews still required.",
+   "headline": "Taiwan votes yes to nuclear",
+   "id": 3,
+   "image_location": "Taipei, Taiwan",
+   "pub_date": "2026-11-28",
+   "region": "E. Asia",
+   "scene": 12,
+   "source_family": "national",
+   "source_url": "https://ceo.com.pl/en/taiwan-nuclear-referendum-electricity-demand-2026/",
+   "verification": "CEC preliminary counts via CNA; referendum passed the ~5m-vote threshold. Note: the later final tally (7,434,677 yes / 4,557,768 no, 61.99%) differs slightly from the 28 Nov preliminary figures used here — the ledger uses the 28 Nov preliminary figures as reported on the day."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-28",
+   "facts": "The Liberal-National Coalition won Victoria's state election, ending 12 years of Labor rule; ABC projected 48 of 88 lower-house seats. Premier Ben Carroll conceded before 20:30 and lost his own seat of Niddrie. Jess Wilson, 36, becomes Victoria's first woman elected premier and youngest premier in 150+ years. (Election landslide — NOT a geological landslide.)",
+   "headline": "Victoria dumps Labor after 12 years",
+   "id": 4,
+   "image_location": "Melbourne, Victoria, Australia",
+   "pub_date": "2026-11-28",
+   "region": "World",
+   "scene": 4,
+   "source_family": "national",
+   "source_url": "https://theworldopinion.com/world/victoria-election-coalition-wins-ends-labor-rule",
+   "verification": "ABC projection (48 of 88 seats) via report; Carroll conceded before 20:30 and lost Niddrie — first Victorian premier to lose his seat since 1945. Seat counts are projections, not final certified results."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-28",
+   "facts": "A magnitude 5.0 earthquake struck 6 km west-southwest of Manhattan Beach at 09:30 PT, followed by a M4.5 aftershock at 11:41 and 12+ aftershocks; over 550,000 people felt moderate shaking and windows shattered at LAX Terminal 7. No injuries or major damage reported.",
+   "headline": "M5.0 quake shakes Los Angeles",
+   "id": 5,
+   "image_location": "Manhattan Beach, Los Angeles, USA",
+   "pub_date": "2026-11-28",
+   "region": "N. America",
+   "scene": 3,
+   "source_family": "primary",
+   "source_url": "https://www.foxweather.com/weather-news/earthquakes-shake-los-angeles-no-tsunami-danger",
+   "verification": "USGS via Fox Weather; corroborated by weather.com and USA Today (M5.0, 09:30 PT, ~4 miles WSW of Manhattan Beach, 550,000+ felt moderate shaking, LAX windows shattered). USGS reviewed epicentre 33.859N, 118.463W."
+  },
+  {
+   "confidence": "REPORTED",
+   "event_date": "2026-11-28",
+   "facts": "Russia's Defence Ministry said air defences shot down 1,246 Ukrainian drones overnight, including 400+ headed for Moscow — a record claim that could not be independently verified. Ukraine said Russia launched 162 drones, 141 shot down or suppressed, and reported at least 9 civilians killed, 7 at an enterprise in Nizhyn. Label: REPORTED, not CONFIRMED.",
+   "headline": "Russia claims 1,246 drones downed",
+   "id": 6,
+   "image_location": "Moscow, Russia / Nizhyn, Ukraine",
+   "pub_date": "2026-11-28",
+   "region": "E. Europe",
+   "scene": 5,
+   "source_family": "digest",
+   "source_url": "https://oneturn.news/day/2026-11-28/",
+   "verification": "REPORTED claim only: the 1,246 figure could not be independently verified. Corroborated as a reported claim by Reuters (Threads, 28 Nov: 'Russia says it downed 1,246 Ukrainian drones overnight', with a Reuters article link), CNA and Firstpost carrying the same claim on 28 Nov. No direct Reuters article URL was returned by search — digest retained honestly. Do NOT present 1,246 as a confirmed fact anywhere in the image."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-28",
+   "facts": "US Central Command said an aircraft struck the Palau-flagged Pacific Archer with precision munitions in the Gulf of Oman after warnings, disabling its propulsion — the second such action against a vessel trying to bypass the US blockade of Iranian ports. No crew hurt.",
+   "headline": "US disables ship breaching blockade",
+   "id": 7,
+   "image_location": "Gulf of Oman",
+   "pub_date": "2026-11-28",
+   "region": "Middle East",
+   "scene": null,
+   "source_family": "wire",
+   "source_url": "https://www.reflector.com/news/national/ap-news-summary-at-5-24-a-m-est/article_c25a03b6-f7a0-521a-937b-dd806fe451f4.html",
+   "verification": "US Central Command via AP (Reflector AP summary, 28 Nov): precision munitions disabled the propulsion of the Palau-flagged Pacific Archer in the Gulf of Oman; second such action; no crew hurt."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-28",
+   "facts": "Saudi air defences intercepted and destroyed a Houthi cruise missile aimed at Riyadh on Saturday — the third weapon type fired at the kingdom in 72 hours — plus ballistic missiles aimed at the south and Al-Shuqaiq. Houthi media said Saudi strikes on Sanaa wounded 15.",
+   "headline": "Houthi missile at Riyadh intercepted",
+   "id": 8,
+   "image_location": "Riyadh, Saudi Arabia",
+   "pub_date": "2026-11-28",
+   "region": "Middle East",
+   "scene": 6,
+   "source_family": "wire",
+   "source_url": "https://www.reuters.com/world/middle-east/saudi-arabia-intercepts-missiles-houthis-claim-attacks-riyadh-airport-energy-2026-11-28/",
+   "verification": "Reuters, 28 Nov 2026: Saudi air defences intercepted a Houthi cruise missile aimed at Riyadh (third weapon type in 72 hours), plus ballistic missiles aimed at the south and Al-Shuqaiq; Houthi media said Saudi strikes on Sanaa wounded 15."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-27",
+   "facts": "An Israeli strike late Friday outside a Médecins Sans Frontières clinic in Gaza City killed two MSF security guards; MSF said it was outraged and the WHO condemned the attack. The Israeli military confirmed the strike and said the men were Hamas members posing as aid workers, which MSF rejects. MSF staff killed in Gaza now total 17.",
+   "headline": "Israeli strike kills two MSF staff",
+   "id": 9,
+   "image_location": "Gaza City",
+   "pub_date": "2026-11-28",
+   "region": "Middle East",
+   "scene": null,
+   "source_family": "primary",
+   "source_url": "https://www.msf.org/msf-condemns-israeli-drone-strike-killed-two-staff-working-gaza-city",
+   "verification": "Pub-28: event Fri 27 Nov night, first reported Sat 28 Nov. MSF primary statement (28 Nov): Israeli drone strike killed two unarmed watchmen outside the Gaza City clinic; MSF total killed in Gaza now 17; WHO condemned the attack. Israeli military confirmed the strike and said the men were Hamas members, which MSF rejects. Corroborated by Reuters (28 Nov) and CNN."
+  },
+  {
+   "confidence": "REPORTED",
+   "event_date": "2026-11-28",
+   "facts": "A Myanmar military airstrike hit a house where a wedding was being prepared in Moe Bye, on the Shan–Karenni border, killing 21 people including 5 children and wounding 40+, a local rescue group said; a witness found 17 bodies. AFP could not independently verify the videos.",
+   "headline": "Myanmar wedding strike kills 21",
+   "id": 10,
+   "image_location": "Moe Bye, Shan State, Myanmar",
+   "pub_date": "2026-11-28",
+   "region": "SE Asia",
+   "scene": 7,
+   "source_family": "wire",
+   "source_url": "https://dailyfoxnews.com/news/53453/airstrike-on-myanmar-wedding-venue-kills-around-20-witnesses",
+   "verification": "AFP via syndication (28 Nov): local rescue group said the airstrike hit a wedding-preparation house in Moe Bye, killing 21 incl. 5 children, wounding 40+; witness found 17 bodies. AFP could not independently verify the videos — REPORTED, not CONFIRMED."
+  },
+  {
+   "confidence": "REPORTED",
+   "event_date": "2026-11-26",
+   "facts": "A Myanmar military airstrike on a school and monastery compound in Sinbaungwe Township, Magway Region, killed at least 30 people including an infant and schoolchildren, the opposition National Unity Government said; 4 bombs, 12 artillery shells and 7 suicide drones were used. Reuters could not independently verify the toll.",
+   "headline": "Myanmar school strike kills 30",
+   "id": 11,
+   "image_location": "Sinbaungwe, Magway Region, Myanmar",
+   "pub_date": "2026-11-28",
+   "region": "SE Asia",
+   "scene": null,
+   "source_family": "wire",
+   "source_url": "https://ksevradio.com/myanmar-military-airstrike-on-village-school-kills-at-least-30-people-opposition-says/",
+   "verification": "Pub-28: strike Thu 26 Nov, first Reuters report Sat 28 Nov. Reuters via SRN: opposition National Unity Government said the airstrike on a school and monastery compound in Sinbaungwe Township, Magway, killed at least 30 incl. an infant and schoolchildren; 4 bombs, 12 artillery shells, 7 suicide drones. Reuters could not independently verify the toll — REPORTED."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-28",
+   "facts": "The International Tribunal for the Law of the Sea voted 18–3 that it lacked jurisdiction over sovereignty, rejecting Argentina's bid to halt the Sea Lion oil project off the Falkland Islands. President Milei said the ruling is not the last word and announced arbitration.",
+   "headline": "Tribunal backs Falklands oil drilling",
+   "id": 12,
+   "image_location": "Falkland Islands (Stanley)",
+   "pub_date": "2026-11-28",
+   "region": "Latin Am.",
+   "scene": 8,
+   "source_family": "primary",
+   "source_url": "https://news.un.org/en/story/2026/11/1168895",
+   "verification": "ITLOS ruling 28 Nov via UN News (primary): tribunal voted 18–3 it lacked jurisdiction over sovereignty, rejecting Argentina's bid to halt the Sea Lion project; corroborated by CNN and Reuters (28 Nov). Milei said the ruling is not the last word and announced arbitration."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-28",
+   "facts": "Spaniards vote Sunday in a snap general election; final polls put the conservative People's Party ahead of Prime Minister Pedro Sánchez's Socialists, with far-right Vox third, and PP+Vox together possibly winning a majority. Housing and migration drove the campaign.",
+   "headline": "Spain votes Sunday, right leads",
+   "id": 13,
+   "image_location": "Madrid, Spain",
+   "pub_date": "2026-11-28",
+   "region": "W. Europe",
+   "scene": null,
+   "source_family": "digest",
+   "source_url": "https://oneturn.news/day/2026-11-28/",
+   "verification": "Digest (oneturn 28 Nov, citing Guardian / BBC / Al Jazeera), corroborated by 28 Nov reporting (DailyFlash, Particle, The Curtain): PP narrowly ahead (~31%), PSOE ~29%, Vox ~18%; PP+Vox forecast at ~187-191 of 350 seats (176 needed); vote Sunday 29 Nov. No direct Guardian/BBC article URL was found in 1–2 searches (a bbcbreakingnews.pages.dev mirror was found and NOT used) — digest retained honestly."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-28",
+   "facts": "Turnout fell sharply at largely peaceful marches across France over violence against women, the cost of living and student rights: 44,500 people nationwide including 12,500 in Paris, against 82,500 (21,500 in Paris) a week earlier. 70,000 security forces were deployed; 7 police were injured in Biarritz.",
+   "headline": "France marches shrink to 44,500",
+   "id": 14,
+   "image_location": "Paris, France",
+   "notes": "Scene 13 — replaces demoted #21 (Ibiza tanker).",
+   "pub_date": "2026-11-28",
+   "region": "W. Europe",
+   "scene": 13,
+   "source_family": "wire",
+   "source_url": "https://www.reuters.com/world/turnout-down-sharply-largely-peaceful-marches-across-france-2026-11-28/",
+   "verification": "Reuters, 28 Nov 2026: turnout 44,500 nationwide incl. 12,500 in Paris, vs 82,500 (21,500 in Paris) a week earlier; 70,000 security forces deployed; 7 police injured in Biarritz. SCENE 13 — replaces demoted #21 (Ibiza tanker) as the 13th scene."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-27",
+   "facts": "US shoppers spent a record $13.1bn online on Black Friday, up 11.1% on last year and above Adobe's $12.9bn forecast, led by electronics and gaming — while also stocking up on cleaning, pet-care and hygiene essentials.",
+   "headline": "Black Friday online hits $13.1bn",
+   "id": 16,
+   "image_location": "New York, USA",
+   "pub_date": "2026-11-28",
+   "region": "N. America",
+   "scene": 9,
+   "source_family": "wire",
+   "source_url": "https://ksevradio.com/black-friday-online-shopping-rises-to-13-1-billion-in-the-us-adobe-analytics-data-shows/",
+   "verification": "Pub-28: spending day Fri 27 Nov; final Adobe total published Sat 28 Nov via Reuters. Reuters/Adobe: record $13.1bn online on Black Friday, +11.1% YoY, above Adobe's $12.9bn forecast; led by electronics and gaming. NOT a lead (event 27 Nov; date shown honestly)."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-27",
+   "facts": "US regulators shut United Fidelity Bank of Evansville, Indiana ($5.9bn assets, $5.4bn deposits); First Citizens takes over deposits and assets. The FDIC estimates a $1.83bn cost to the deposit insurance fund — the biggest US bank failure since April 2024 and the 7th of 2026.",
+   "headline": "Biggest US bank failure since 2024",
+   "id": 17,
+   "image_location": "Evansville, Indiana, USA",
+   "pub_date": "2026-11-28",
+   "region": "N. America",
+   "scene": 11,
+   "source_family": "primary",
+   "source_url": "https://todaynewsbrief.com/article/business-united-fidelity-bank-failure-first-citizens-fdic-v20261128",
+   "verification": "Pub-28: closed Fri 27 Nov, first Reuters report Sat 28 Nov. FDIC/OCC + wire: regulators shut United Fidelity Bank, Evansville, Indiana ($5.9bn assets, $5.4bn deposits); First Citizens takes over; FDIC estimates $1.83bn cost to the deposit insurance fund — biggest US bank failure since April 2024, 7th of 2026. NOT a lead (event 27 Nov; date shown honestly)."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-27",
+   "facts": "A Peruvian Air Force helicopter crashed during a mission to rescue a military patrol in the VRAEM coca-growing valley, killing 8 people; pilot Enzo Espinoza Roque was the sole survivor and was flown to Lima.",
+   "headline": "Peru helicopter crash kills eight",
+   "id": 18,
+   "image_location": "VRAEM valley, Peru",
+   "pub_date": "2026-11-28",
+   "region": "Latin Am.",
+   "scene": null,
+   "source_family": "national",
+   "source_url": "https://www.theenergytribune.com/world/2026/11/28/261404",
+   "verification": "Pub-28: crash Fri 27 Nov, first BBC report Sat 28 Nov. BBC via report (Energy Tribune, 28 Nov): Peruvian Air Force helicopter crashed during a rescue mission in the VRAEM valley, killing 8; pilot Enzo Espinoza Roque sole survivor, flown to Lima."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-28",
+   "facts": "Caretaker PM Benjamin Netanyahu said he would let opposition leader Gadi Eisenkot serve first in a rotating premiership, two years each, after three weeks of unity-government talks. Eisenkot has not accepted.",
+   "headline": "Netanyahu offers rotating premiership",
+   "id": 23,
+   "image_location": "Jerusalem, Israel",
+   "pub_date": "2026-11-28",
+   "region": "Middle East",
+   "scene": null,
+   "source_family": "national",
+   "source_url": "https://www.dailyprabhat.com/netanyahu-agrees-to-let-eisenkot-serve-first-as-prime-minister-in-proposed-rotation-deal/",
+   "verification": "ANI (Jerusalem, 28 Nov): Netanyahu posted on X on Saturday offering to let Eisenkot serve first in a rotating premiership; Eisenkot has not accepted. Corroborated by Middle East Monitor and Particle (28 Nov)."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-28",
+   "facts": "Foreign ministers of 8 countries — Australia, Belgium, Canada, France, Luxembourg, Norway, Poland and the UK — called on the Palestinian Authority to hold legislative and presidential elections in Q1 2027, regretting President Abbas's postponement of polls due 28 Nov and early 2027.",
+   "headline": "Eight nations urge Palestinian elections",
+   "id": 24,
+   "image_location": "Ramallah, West Bank",
+   "pub_date": "2026-11-28",
+   "region": "Middle East",
+   "scene": null,
+   "source_family": "wire",
+   "source_url": "https://www.reuters.com/world/asia-pacific/eight-countries-urge-palestinian-authority-hold-elections-by-early-2027-2026-11-28/",
+   "verification": "Reuters, 28 Nov 2026: foreign ministers of 8 countries (Australia, Belgium, Canada, France, Luxembourg, Norway, Poland, UK) called on the Palestinian Authority to hold legislative and presidential elections in Q1 2027, regretting Abbas's postponement of polls due 28 Nov and early 2027."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-28",
+   "facts": "President Lee Jae Myung attended a groundbreaking in Gangwon for a major AI data centre and pledged all-out efforts to lead the AI race, as countries race to build AI computing capacity.",
+   "headline": "South Korea breaks ground on AI centre",
+   "id": 30,
+   "image_location": "Gangwon, South Korea",
+   "pub_date": "2026-11-28",
+   "region": "E. Asia",
+   "scene": null,
+   "source_family": "national",
+   "source_url": "https://www.koreajoongangdaily.com/korea/lee-vows-to-make-ai-data-centers-driving-force-of-regional-development-as-gs-breaks-ground-on-gangwon-facility/12995359",
+   "verification": "Korea JoongAng Daily (Yonhap photo, published 2026-11-28T05:07:44Z): President Lee Jae Myung attended the groundbreaking in Donghae, Gangwon, for the GS AI data centre (2.4 GW campus, first phase 1.2 GW) and pledged all-out efforts to lead the AI race."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-28",
+   "facts": "Thousands rallied in Tirana demanding PM Edi Rama resign; protesters threw stones and petrol bombs at police, who used tear gas and water cannon. Protests began in May over a luxury hotel project and have run for months.",
+   "headline": "Tirana student protests turn violent",
+   "id": 33,
+   "image_location": "Tirana, Albania",
+   "pub_date": "2026-11-28",
+   "region": "E. Europe",
+   "scene": 10,
+   "source_family": "wire",
+   "source_url": "https://www.reuters.com/world/student-led-protest-albania-turns-violent-2026-11-28/",
+   "verification": "Reuters, 28 Nov 2026: thousands rallied in Tirana demanding PM Edi Rama resign; protesters threw stones and petrol bombs at police, who used tear gas, water cannon and rubber bullets; protests began in May over a luxury hotel project and have run for months. Corroborated by AP (28 Nov; 30 injured incl. journalists and police)."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-28",
+   "facts": "Costa Rica refused entry to Francesca Albanese, the UN special rapporteur on Palestinian territories, held her at the airport for two nights and cited national security; the constitutional court ordered her release and she left for Mexico.",
+   "headline": "Costa Rica bars UN rapporteur",
+   "id": 38,
+   "image_location": "San José, Costa Rica",
+   "pub_date": "2026-11-28",
+   "region": "Latin Am.",
+   "scene": null,
+   "source_family": "wire",
+   "source_url": "https://www.reuters.com/world/americas/un-rapporteur-albanese-arrives-mexico-after-costa-rica-barred-her-entry-2026-11-28/",
+   "verification": "Reuters, 28 Nov 2026: Francesca Albanese arrived in Mexico City on Saturday after Costa Rica barred her entry; she was held two nights at San Jose airport and the constitutional court ordered her release (hotel, then departure on her own terms). The 28 Nov event is the release/departure/arrival in Mexico; the refusal itself was Thu 26 Nov (immigration chief cited an international alert / national security). Corroborated by AP (28 Nov)."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-28",
+   "facts": "Macy's milestone 100th Thanksgiving Day parade, postponed for the first time in its history by storms, was held on Saturday as a do-over with 100 balloons and 1,000 clowns.",
+   "headline": "Macy's parade gets do-over",
+   "id": 43,
+   "image_location": "New York City, USA",
+   "pub_date": "2026-11-28",
+   "region": "N. America",
+   "scene": null,
+   "source_family": "wire",
+   "source_url": "https://www.lapost.com/content/postponed-macy-s-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1-000-clowns",
+   "verification": "AP via LA Post (28 Nov): Macy's milestone 100th Thanksgiving Day parade, postponed for the first time by storms, was held on Saturday as a do-over with 100 balloons and 1,000 clowns; stepped off Saturday morning in Manhattan. Corroborated by Reflector/AP."
+  },
+  {
+   "confidence": "CONFIRMED",
+   "event_date": "2026-11-28",
+   "facts": "American Ilia Malinin won the NHK Trophy in Tokyo on Saturday, after scoring 114.81 points in Friday's short program — breaking Nathan Chen's record of 113.97 from the 2022 Olympics. He is known for landing quadruple jumps.",
+   "headline": "Malinin sets short-program world record",
+   "id": 44,
+   "image_location": "Tokyo, Japan",
+   "pub_date": "2026-11-28",
+   "region": "E. Asia",
+   "scene": null,
+   "source_family": "national",
+   "source_url": "https://www.tsn.ca/figure-skating/article/american-skater-malinin-recovers-from-early-error-to-win-nhk-trophy-qualify-for-grand-prix-final/",
+   "verification": "AP via TSN (28 Nov): Malinin won the NHK Trophy on Saturday and qualified for the Grand Prix Final; his world-record 114.81 short-program score was set on Friday (Reuters, 27 Nov). The 28 Nov event is the title win; the record skate itself was Fri 27 Nov — date shown honestly. Corroborated by NBC Sports and Wikipedia (114.81, 2026 NHK Trophy)."
+  },
+  {
+   "id": 45,
+   "headline": "Canada beats Panama 4-0, books World Cup and Olympics",
+   "source_url": "https://news.canadasoccer.com/canada-qualifies-for-fifa-womens-world-cup-brazil-2027-and-the-la28-olympic-games",
+   "event_date": "2026-11-28",
+   "pub_date": "2026-11-28",
+   "facts": "Canada's women's team beat Panama 4-0 in the Concacaf W Championship quarter-final in Mansfield, Texas, on Saturday, securing places at the FIFA Women's World Cup Brazil 2027 and the LA28 Olympics. Evelyne Viens scored twice.",
+   "verification": "Canada Soccer (official primary): dateline 'MANSFIELD, TEXAS (November 28, 2026)'; page opened and read 28 Nov 21:56 UTC. Corroborated by TSN and AP.",
+   "confidence": "CONFIRMED",
+   "region": "N. America",
+   "source_family": "primary",
+   "image_location": "Mansfield, Texas, USA",
+   "scene": null
+  },
+  {
+   "id": 46,
+   "headline": "Brentford win 4-0 at Old Trafford, first since 1937",
+   "source_url": "https://www.reuters.com/sports/soccer/pochettinos-old-trafford-debut-turns-sour-united-lose-4-0-brentford-2026-11-28/",
+   "event_date": "2026-11-28",
+   "pub_date": "2026-11-28",
+   "facts": "Brentford beat Manchester United 4-0 at Old Trafford on Saturday, their first win there since 1937. Callum Wilson scored twice in the first half; Kristoffer Ajer and Kevin Schade added late goals.",
+   "verification": "Reuters, URL slug dated 2026-11-28: '4-0 Premier League rout at Old Trafford on Saturday'. Corroborated by Brentford FC (28 Nov) and TNT Sports.",
+   "confidence": "CONFIRMED",
+   "region": "W. Europe",
+   "source_family": "wire",
+   "image_location": "Old Trafford, Manchester, United Kingdom",
+   "scene": null
+  },
+  {
+   "id": 47,
+   "headline": "Ohio State blanks Michigan 45-0, largest margin ever",
+   "source_url": "https://www.nbcsports.com/college-football/news/no-25-ohio-state-routs-michigan-45-0-as-jeremiah-smith-sets-big-ten-touchdown-record",
+   "event_date": "2026-11-28",
+   "pub_date": "2026-11-28",
+   "facts": "No. 25 Ohio State beat Michigan 45-0 in Columbus on Saturday in the 122nd 'The Game'. Jeremiah Smith scored three touchdowns and set the Big Ten single-season touchdown record (20). Largest margin ever in the rivalry; first shutout since 1962.",
+   "verification": "AP text via NBC Sports: 'rolled to a 45-0 victory over Michigan on Saturday'; AP copy stamped 11/28/2026 16:00 -0500; 247Sports 2026-11-28T20:17:00Z.",
+   "confidence": "CONFIRMED",
+   "region": "N. America",
+   "source_family": "wire",
+   "image_location": "Columbus, Ohio, USA",
+   "scene": null
+  },
+  {
+   "id": 48,
+   "headline": "M5.1 quake hits Laos-China border region",
+   "source_url": "https://earthquakelist.org/news/2026/11/28/m5-1-earthquake-laos-1363162/",
+   "event_date": "2026-11-28",
+   "pub_date": "2026-11-28",
+   "facts": "A magnitude 5.1 earthquake struck 73 km NNW of Phongsali, Laos, on Saturday 28 Nov at 01:17 UTC, at a shallow depth of 10 km. Four aftershocks followed, the largest M4.1. No major damage reported.",
+   "verification": "Specialist seismic source (USGS telemetry, event us6000ue1b; EMSC 20261128_0000021). Coordinator verified fresh 29 Nov via search: multiple sources confirm M5.1, 73 km NNW Phongsali, 28 Nov 01:17 UTC, USGS reviewed.",
+   "confidence": "CONFIRMED",
+   "region": "SE Asia",
+   "source_family": "specialist",
+   "image_location": "Phongsali, Laos (Laos-China border)",
+   "scene": null
+  },
+  {
+   "id": 49,
+   "headline": "EU delays hybrid emissions rating change until 2030",
+   "source_url": "https://www.reuters.com/sustainability/climate-energy/eu-set-delay-plug-in-hybrid-emissions-rating-update-until-2030-2026-11-28/",
+   "event_date": "2026-11-28",
+   "pub_date": "2026-11-28",
+   "facts": "The European Commission said on Saturday it was postponing until 1 January 2030 adjustments to its emissions rating for plug-in hybrid vehicles (utility factor). The change had been scheduled for 29 Nov.",
+   "verification": "Reuters, URL slug dated 2026-11-28: 'The European Commission said on Saturday it was postponing until 2030 adjustments to its emissions rating for certain plug-in hybrid vehicles'.",
+   "confidence": "CONFIRMED",
+   "region": "W. Europe",
+   "source_family": "wire",
+   "image_location": "Brussels, Belgium",
+   "scene": null
+  },
+  {
+   "id": 50,
+   "headline": "India warns inflation may pick up on weather, supply risks",
+   "source_url": "https://www.reuters.com/world/india/weather-supply-uncertainties-may-accelerate-india-inflation-report-says-2026-11-28/",
+   "event_date": "2026-11-28",
+   "pub_date": "2026-11-28",
+   "facts": "India's government said in its monthly economic report released Saturday that inflation could rise in coming months on weather and supply uncertainty, though moderate oil prices and a stronger rupee may contain pressure.",
+   "verification": "Reuters, URL slug dated 2026-11-28: 'report released on Saturday'.",
+   "confidence": "CONFIRMED",
+   "region": "S. Asia",
+   "source_family": "wire",
+   "image_location": "New Delhi, India",
+   "scene": null
+  },
+  {
+   "id": 51,
+   "headline": "Iran tells Iraq to reject US pressure on border trade",
+   "source_url": "https://www.reuters.com/world/middle-east/iran-urges-iraq-reject-us-interference-cross-border-trade-2026-11-28/",
+   "event_date": "2026-11-28",
+   "pub_date": "2026-11-28",
+   "facts": "Iran urged Iraq not to let other countries interfere in the two neighbours' affairs after media reported Iraq closed several border posts following a US request. Iran's security chief Mohsen Rezaei told visiting Iraqi security adviser Qasim al-Aboudi, Iranian media reported Saturday.",
+   "verification": "Reuters, URL slug dated 2026-11-28: 'Iranian media reported on Saturday'.",
+   "confidence": "CONFIRMED",
+   "region": "Middle East",
+   "source_family": "wire",
+   "image_location": "Tehran, Iran",
+   "scene": null
+  },
+  {
+   "id": 52,
+   "headline": "Two migrants die off Gavdos; 1,000 rescued near Crete",
+   "source_url": "https://www.reuters.com/world/greece-retrieves-two-dead-migrants-rescues-41-near-crete-2026-11-28/",
+   "event_date": "2026-11-28",
+   "pub_date": "2026-11-28",
+   "facts": "Greece's coast guard said on Saturday it retrieved two dead migrants and rescued 41 on Gavdos island, and brought about 1,000 others ashore from boats off Crete in more than a dozen rescue operations in one day.",
+   "verification": "Reuters, URL slug dated 2026-11-28, dateline 'ATHENS, Nov 28 (Reuters)'. Corroborated by AFP (Athens, Nov 28) and CNA.",
+   "confidence": "CONFIRMED",
+   "region": "W. Europe",
+   "source_family": "wire",
+   "image_location": "Gavdos, Greece",
+   "scene": null
+  },
+  {
+   "id": 53,
+   "headline": "Thailand to ban mining chemicals bound for Myanmar mines",
+   "source_url": "https://www.reuters.com/legal/litigation/thailand-issue-ban-exports-chemicals-used-myanmar-rare-earth-mining-monday-2026-11-28/",
+   "event_date": "2026-11-28",
+   "pub_date": "2026-11-28",
+   "facts": "Thailand's PM Anutin Charnvirakul said on a weekly government TV programme on Saturday that Thailand will issue a ban on exports of chemicals used in mining on Monday, targeting rare-earth mining in Myanmar amid cross-border pollution fears.",
+   "verification": "Reuters, URL slug dated 2026-11-28, dateline 'BANGKOK, Nov 28 (Reuters)'. Note: announced Saturday 28 Nov; the ban itself is issued Monday — the counted date is the announcement.",
+   "confidence": "CONFIRMED",
+   "region": "SE Asia",
+   "source_family": "wire",
+   "image_location": "Bangkok, Thailand",
+   "scene": null
+  },
+  {
+   "id": 54,
+   "headline": "Armed men board cargo ship off Yemen, later leave vessel",
+   "source_url": "https://dailyfoxnews.com/news/53408/armed-group-boards-cargo-ship-off-yemen-and-takes-control-ukmto-says",
+   "event_date": "2026-11-28",
+   "pub_date": "2026-11-28",
+   "facts": "Armed individuals boarded a cargo ship 64 nautical miles southwest of Yemen's Balhaf at 0630 GMT on Saturday and took control, UKMTO said. UKMTO later reported the boarders had left, the crew were safe, and the ship continued to its next port. The vessel was identified as the Panama-flagged MV Marsa Virgo.",
+   "verification": "Reuters wire text carried by syndication, dateline 'Nov 28 (Reuters)'; UKMTO Warning 225-26 stamped '28 Nov 2026 at 0630UTC'. Honest note: no reuters.com article URL was returned by search — source is syndication carrying the Reuters wire verbatim. Attacker identity still disputed — REPORTED.",
+   "confidence": "REPORTED",
+   "region": "Middle East",
+   "source_family": "wire",
+   "image_location": "Gulf of Aden, off Balhaf, Yemen",
+   "scene": null
+  },
+  {
+   "id": 55,
+   "headline": "Nigeria tests BVAS in nationwide mock election",
+   "source_url": "https://dataphyte.com/topic/elections/yiaga-africa-identifies-electoral-technology-gaps-in-inecs-bvas-mock-exercise",
+   "event_date": "2026-11-28",
+   "pub_date": "2026-11-28",
+   "facts": "Nigeria's INEC ran a nationwide mock accreditation and results-upload exercise on Saturday 28 Nov at about 17,676 polling units in 36 states and the FCT, testing upgraded BVAS devices and electronic transmission to the IReV portal ahead of the 2027 elections. Observers reported delays, some BVAS faults and low turnout.",
+   "verification": "Dataphyte (Yiaga Africa statement): exercise 'conducted on November 28, 2026'. Corroborated by Naija247 (URL dated 2026/11/28) and This Dawn (28 Nov).",
+   "confidence": "CONFIRMED",
+   "region": "Africa",
+   "source_family": "specialist",
+   "image_location": "Abuja, Nigeria",
+   "scene": null
+  },
+  {
+   "id": 56,
+   "headline": "Supreme Court to weigh AR-15 bans in December hearing",
+   "source_url": "https://www.reuters.com/legal/government/years-after-sandy-hook-massacre-us-supreme-court-case-targets-assault-weapons-2026-11-28/",
+   "event_date": "2026-11-28",
+   "pub_date": "2026-11-28",
+   "facts": "The US Supreme Court is scheduled to hear arguments on Wednesday 2 December in a case that could strike down Connecticut's post-Sandy Hook assault-weapons ban and Cook County rules and declare a constitutional right to own arms like the AR-15. Eleven states plus Washington DC ban AR-15s; the Trump administration backs the challengers.",
+   "verification": "Reuters, URL slug dated 2026-11-28, dateline 'NEWTOWN, Connecticut, Nov 28 (Reuters)'. Preview published 28 Nov; the hearing itself is 2 Dec — passes via first-publication 28 Nov, same logic as #13 Spain ('votes Sunday').",
+   "confidence": "CONFIRMED",
+   "region": "N. America",
+   "source_family": "wire",
+   "image_location": "Newtown, Connecticut, USA",
+   "scene": null
+  }
+ ],
+ "swaps": [
+  {
+   "in_headline": null,
+   "in_id": null,
+   "out_headline": "Tanker capsizes off Ibiza",
+   "out_id": 21,
+   "reason": "DATE — event Thu 26 Nov (Reuters 26 Nov): tanker Med Emre capsized early hours Thu 26 Nov, 7,000t diesel, 1 dead; the oneturn.news digest re-reported it as a 28 Nov story. Verified against the 27 Nov draft stories.md line 15 and its DATE CHECK strip, where it was already listed as a 26 Nov event. Demoted from included #21 to rejected DATE before freeze; no replacement story added (total 44 → 43). Scene 13 reassigned to #14 (France marches).",
+   "url": "https://oneturn.news/day/2026-11-28/"
+  },
+  {
+   "out_id": 15,
+   "out_headline": "UK energy bills to rise 26%",
+   "in_id": null,
+   "in_headline": null,
+   "reason": "DATE — Ofgem announced the 26% price-cap rise Wed 25 Nov; oneturn carries the same story 25 Nov. 28 Nov entry is a re-report, not a first report.",
+   "url": "https://oneturn.news/day/2026-11-28/"
+  },
+  {
+   "out_id": 19,
+   "out_headline": "El Niño floods hit Peru, Ecuador",
+   "in_id": null,
+   "in_headline": null,
+   "reason": "DATE — El Niño rains began Thu 26 Nov; Piura flooding + Ecuador SNGR toll (34 dead, 47,000 affected) reported Fri 27 Nov (Al Jazeera/Anadolu 27 Nov headline). Verified fresh by coordinator 29 Nov via search (Reuters/Al Jazeera Friday reports). Demoted from scene 12; scene 12 reassigned to #3 Taiwan nuclear.",
+   "url": "https://jamaicainquirer.com/el-nino-linked-deluges-flood-cities-in-peru-ecuador/"
+  },
+  {
+   "out_id": 20,
+   "out_headline": "Eight dead on Canary migrant boat",
+   "in_id": null,
+   "in_headline": null,
+   "reason": "DATE — Spanish maritime rescue reported the rescue Fri 27 Nov (Reuters 'MADRID, Nov 27'; Al Jazeera published 27 Nov). Verified fresh by coordinator 29 Nov via search. Demoted from scene 10; scene 10 reassigned to #33 Tirana.",
+   "url": "https://www.theenergytribune.com/world/2026/11/28/261403"
+  },
+  {
+   "out_id": 22,
+   "out_headline": "Zelensky questions Trump-Putin friendship",
+   "in_id": null,
+   "in_headline": null,
+   "reason": "DATE — BBC interview broadcast Fri 27 Nov (Reuters Nov 27; TBS 27 Nov 10:20).",
+   "url": "https://oneturn.news/day/2026-11-28/"
+  },
+  {
+   "out_id": 25,
+   "out_headline": "Uganda starts first mRNA Ebola trial",
+   "in_id": null,
+   "in_headline": null,
+   "reason": "DATE — Uganda mRNA Ebola trial announced Fri 27 Nov (Reuters KAMPALA, Nov 27).",
+   "url": "https://www.cnbc.africa/2026/uganda-launches-africas-first-trial-of-an-mrna-bundibugyo-ebola-vaccine"
+  },
+  {
+   "out_id": 26,
+   "out_headline": "Uganda to pull troops from Lubero",
+   "in_id": null,
+   "in_headline": null,
+   "reason": "DATE — UPDF withdrawal statement issued Fri 27 Nov.",
+   "url": "https://thevoicenewsmagazine.com/uganda-to-withdraw-troops-from-dr-congo-town-after-army-chiefs-threat-sparks-row/"
+  },
+  {
+   "out_id": 27,
+   "out_headline": "Guinea-Bissau junta delays vote to 2028",
+   "in_id": null,
+   "in_headline": null,
+   "reason": "DATE — Decree delaying elections issued Thu 26 Nov (AP Bissau, 26 Nov).",
+   "url": "https://www.lapost.com/content/guinea-bissau-s-military-junta-postpones-elections-until-2028-extending-its-rule-by-two-years"
+  },
+  {
+   "out_id": 28,
+   "out_headline": "India revives seats and quota bill",
+   "in_id": null,
+   "in_headline": null,
+   "reason": "DATE — Cabinet cleared the package Fri 27 Nov; the substantive event is 27 Nov (Modi's Sat 28 Nov vow restates it, no separate verified wire in hand).",
+   "url": "https://www.thedailyjagran.com/india/news/delimitation-second-bill-2026-50-percent-lok-sabha-seat-increase-womens-quota-special-parliament-session-10337921"
+  },
+  {
+   "out_id": 29,
+   "out_headline": "North Korea hackers launder $6.3bn crypto",
+   "in_id": null,
+   "in_headline": null,
+   "reason": "DATE — FBI attributed the 29 Oct $6.3bn Binance theft 31 Oct; Elliptic memecoin-laundering report 9 Nov. No distinct 28 Nov first report; 28 Nov piece is a follow-up.",
+   "url": "https://cryptobriefing.com/thorchain-north-korea-binance-hack-laundering/"
+  },
+  {
+   "out_id": 31,
+   "out_headline": "Shanghai stocks jump 3.7%",
+   "in_id": null,
+   "in_headline": null,
+   "reason": "DATE — Rally was the Fri 27 Nov close (Beijing market-support pledge); 28 Nov pieces (incl. Tekedia 28 Nov 00:40Z) re-report Friday's close.",
+   "url": "https://www.tekedia.com/chinese-stocks-surge-as-beijing-signals-bigger-role-for-state-investors-to-stabilize-market/"
+  },
+  {
+   "out_id": 32,
+   "out_headline": "Estonia to close Russia border",
+   "in_id": null,
+   "in_headline": null,
+   "reason": "DATE — Closure decision announced 15 Nov (FM Tsahkna); 28 Nov angle is pre-deadline queues + a Fri 27 Nov drone alert, not a 28 Nov event.",
+   "url": "https://brusselsreporter.com/europe/2026/estonia-close-all-five-road/"
+  },
+  {
+   "out_id": 34,
+   "out_headline": "Putin unveils nuclear-powered submarine",
+   "in_id": null,
+   "in_headline": null,
+   "reason": "DATE — Submarine commissioning ceremony Fri 27 Nov (Sevmash, Severodvinsk).",
+   "url": "https://www.theenergytribune.com/world/2026/11/28/261405"
+  },
+  {
+   "out_id": 35,
+   "out_headline": "Venezuela to repeal opposition ban",
+   "in_id": null,
+   "in_headline": null,
+   "reason": "DATE — Repeal announced Thu 26 Nov (Insight International 26 Nov).",
+   "url": "https://theinsightinternational.com/venezuela-to-repeal-simon-bolivar-law-barring-opposition-from-office-november-26/"
+  },
+  {
+   "out_id": 36,
+   "out_headline": "Lula picks banker as finance minister",
+   "in_id": null,
+   "in_headline": null,
+   "reason": "DATE — Lula named Trabuco Thu 26 Nov (confirmed late Fri 27 Nov). Figure conflict also noted: digest '-1.65%' unverified vs real strengthening ~4% on 27 Nov.",
+   "url": "https://oneturn.news/day/2026-11-28/"
+  },
+  {
+   "out_id": 37,
+   "out_headline": "Mexico files complaint over DEA tips",
+   "in_id": null,
+   "in_headline": null,
+   "reason": "DATE — Complaint announced Fri 27 Nov; DEA tip lines announced Wed 25 Nov.",
+   "url": "https://foxnews.com/us/mexico-president-claudia-sheinbaum-protests-new-dea-tip-line-reporting-criminals-corrupt-officials"
+  },
+  {
+   "out_id": 39,
+   "out_headline": "WHO says measles progress stalled",
+   "in_id": null,
+   "in_headline": null,
+   "reason": "DATE — WHO measles report released Fri 27 Nov (presser 25 Nov; Global Issues URL dated 27 Nov).",
+   "url": "https://www.globalissues.org/news/2026/11/27/44712"
+  },
+  {
+   "out_id": 40,
+   "out_headline": "UN warns hunger deepens in 16 nations",
+   "in_id": null,
+   "in_headline": null,
+   "reason": "DATE — FAO/WFP Hunger Hotspots report released Fri 27 Nov (Reuters ROME, Nov 27).",
+   "url": "https://srnnews.com/un-warns-famine-risks-rising-as-hunger-hotspots-increase/"
+  },
+  {
+   "out_id": 41,
+   "out_headline": "US Air Force cloud platform hacked",
+   "in_id": null,
+   "in_headline": null,
+   "reason": "DATE — Underlying Reuters exclusive dated Fri 27 Nov 06:01 EST (Cloud One breach).",
+   "url": "https://oneturn.news/day/2026-11-28/"
+  },
+  {
+   "out_id": 42,
+   "out_headline": "OpenAI countersues Apple",
+   "in_id": null,
+   "in_headline": null,
+   "reason": "DATE — Countersuit filed Fri 27 Nov (CNN URL dated 2026/11/27).",
+   "url": "https://www.cnn.com/2026/11/27/tech/openai-apple-countersuit?cid=external-feeds_iluminar_meta"
+  },
+  {
+   "out_id": null,
+   "out_headline": null,
+   "in_id": 45,
+   "in_headline": "Canada beats Panama 4-0, books World Cup and Olympics",
+   "reason": "REFILL — strict-gate research 29 Nov (refill-28nov.md); event/first-pub 28 Nov with direct source URL.",
+   "url": "https://news.canadasoccer.com/canada-qualifies-for-fifa-womens-world-cup-brazil-2027-and-the-la28-olympic-games"
+  },
+  {
+   "out_id": null,
+   "out_headline": null,
+   "in_id": 46,
+   "in_headline": "Brentford win 4-0 at Old Trafford, first since 1937",
+   "reason": "REFILL — strict-gate research 29 Nov (refill-28nov.md); event/first-pub 28 Nov with direct source URL.",
+   "url": "https://www.reuters.com/sports/soccer/pochettinos-old-trafford-debut-turns-sour-united-lose-4-0-brentford-2026-11-28/"
+  },
+  {
+   "out_id": null,
+   "out_headline": null,
+   "in_id": 47,
+   "in_headline": "Ohio State blanks Michigan 45-0, largest margin ever",
+   "reason": "REFILL — strict-gate research 29 Nov (refill-28nov.md); event/first-pub 28 Nov with direct source URL.",
+   "url": "https://www.nbcsports.com/college-football/news/no-25-ohio-state-routs-michigan-45-0-as-jeremiah-smith-sets-big-ten-touchdown-record"
+  },
+  {
+   "out_id": null,
+   "out_headline": null,
+   "in_id": 48,
+   "in_headline": "M5.1 quake hits Laos-China border region",
+   "reason": "REFILL — strict-gate research 29 Nov (refill-28nov.md); event/first-pub 28 Nov with direct source URL.",
+   "url": "https://earthquakelist.org/news/2026/11/28/m5-1-earthquake-laos-1363162/"
+  },
+  {
+   "out_id": null,
+   "out_headline": null,
+   "in_id": 49,
+   "in_headline": "EU delays hybrid emissions rating change until 2030",
+   "reason": "REFILL — strict-gate research 29 Nov (refill-28nov.md); event/first-pub 28 Nov with direct source URL.",
+   "url": "https://www.reuters.com/sustainability/climate-energy/eu-set-delay-plug-in-hybrid-emissions-rating-update-until-2030-2026-11-28/"
+  },
+  {
+   "out_id": null,
+   "out_headline": null,
+   "in_id": 50,
+   "in_headline": "India warns inflation may pick up on weather, supply risks",
+   "reason": "REFILL — strict-gate research 29 Nov (refill-28nov.md); event/first-pub 28 Nov with direct source URL.",
+   "url": "https://www.reuters.com/world/india/weather-supply-uncertainties-may-accelerate-india-inflation-report-says-2026-11-28/"
+  },
+  {
+   "out_id": null,
+   "out_headline": null,
+   "in_id": 51,
+   "in_headline": "Iran tells Iraq to reject US pressure on border trade",
+   "reason": "REFILL — strict-gate research 29 Nov (refill-28nov.md); event/first-pub 28 Nov with direct source URL.",
+   "url": "https://www.reuters.com/world/middle-east/iran-urges-iraq-reject-us-interference-cross-border-trade-2026-11-28/"
+  },
+  {
+   "out_id": null,
+   "out_headline": null,
+   "in_id": 52,
+   "in_headline": "Two migrants die off Gavdos; 1,000 rescued near Crete",
+   "reason": "REFILL — strict-gate research 29 Nov (refill-28nov.md); event/first-pub 28 Nov with direct source URL.",
+   "url": "https://www.reuters.com/world/greece-retrieves-two-dead-migrants-rescues-41-near-crete-2026-11-28/"
+  },
+  {
+   "out_id": null,
+   "out_headline": null,
+   "in_id": 53,
+   "in_headline": "Thailand to ban mining chemicals bound for Myanmar mines",
+   "reason": "REFILL — strict-gate research 29 Nov (refill-28nov.md); event/first-pub 28 Nov with direct source URL.",
+   "url": "https://www.reuters.com/legal/litigation/thailand-issue-ban-exports-chemicals-used-myanmar-rare-earth-mining-monday-2026-11-28/"
+  },
+  {
+   "out_id": null,
+   "out_headline": null,
+   "in_id": 54,
+   "in_headline": "Armed men board cargo ship off Yemen, later leave vessel",
+   "reason": "REFILL — strict-gate research 29 Nov (refill-28nov.md); event/first-pub 28 Nov with direct source URL.",
+   "url": "https://dailyfoxnews.com/news/53408/armed-group-boards-cargo-ship-off-yemen-and-takes-control-ukmto-says"
+  },
+  {
+   "out_id": null,
+   "out_headline": null,
+   "in_id": 55,
+   "in_headline": "Nigeria tests BVAS in nationwide mock election",
+   "reason": "REFILL — strict-gate research 29 Nov (refill-28nov.md); event/first-pub 28 Nov with direct source URL.",
+   "url": "https://dataphyte.com/topic/elections/yiaga-africa-identifies-electoral-technology-gaps-in-inecs-bvas-mock-exercise"
+  },
+  {
+   "out_id": null,
+   "out_headline": null,
+   "in_id": 56,
+   "in_headline": "Supreme Court to weigh AR-15 bans in December hearing",
+   "reason": "REFILL — strict-gate research 29 Nov (refill-28nov.md); event/first-pub 28 Nov with direct source URL.",
+   "url": "https://www.reuters.com/legal/government/years-after-sandy-hook-massacre-us-supreme-court-case-targets-assault-weapons-2026-11-28/"
+  }
+ ],
+ "title": "Sum up 28 November's world news in one image"
+}
