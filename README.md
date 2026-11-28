@@ -1,59 +1,68 @@
 # THE GLOBAL DISPATCH — 28 November 2026
 
-One-page illustrated newspaper summarising the world's news from
-Saturday 28 November 2026.
-
-## The image
-
-`entry.png` (1024 x 1024, under 1 MiB) packs the whole day onto a
-single broadsheet page:
-
-- **41 stories** from **10 regions**, drawn as **13 scenes** plus a
-  28-item "ALSO ON SATURDAY" index.
-- Three lead scenes: the Kunar school blast (10 killed, 110 wounded),
-  Taiwan's local elections (KMT holds Taipei), and the M5.0 Los Angeles
-  earthquake.
-- A world map with numbered pins (1-13) showing where each scene
-  happened.
-- Six key figures across the top: 1,246 drones claimed downed, $13.1bn
-  Black Friday online sales, 10/110 Kunar, M5.0 LA, 18-3 ITLOS vote,
-  62% Taiwan nuclear referendum.
-- Every scene carries a bare source badge - OFFICIAL, CONFIRMED,
-  REPORTED or ONGOING - with a legend at the foot of the page.
-- A "THESE ARE NOT 28 NOVEMBER" strip names the stories that were
-  excluded, with their real dates (for example the Ibiza tanker,
-  26 Nov), so nothing from another day sneaks in.
+A one-page illustrated newspaper summarising the world news of
+Saturday 28 November 2026: **41 stories, 10 regions, 13 scenes**,
+with a world map, a two-column index of the remaining stories, and a
+date-check strip listing the stories that were excluded and why.
 
 ## Files
 
-- `entry.png` - the image itself.
-- `main.py` - the program that validates and writes the image.
-- `LICENSE` - MIT licence.
+- `entry.png` — the image itself (1024×1024, 897,520 bytes).
+- `main.py` — the program that validates and writes the image.
+- `LICENSE` — MIT licence.
 
-## Running it
+## Running
 
-    python3 main.py
+```sh
+python3 main.py
+```
 
-This validates `entry.png` and writes it to `$MAKEFUN_OUTPUT_DIR`
-when that variable is set, otherwise to `/output/entry.png`. The
-output directory is created if it does not exist yet.
+This validates `entry.png` and writes it unchanged to
+`$MAKEFUN_OUTPUT_DIR/entry.png`, or to `/output/entry.png` when that
+variable is not set. The output file is written directly (no temporary
+file) with mode 0644. The program is deterministic and offline: no
+network, no clock, no randomness.
 
 Useful flags:
 
-    python3 main.py --check       # validate entry.png only, print ok
-    python3 main.py --self-test   # run the pipeline twice, compare bytes
-    python3 main.py --version     # print the program version
+- `python3 main.py --check` — validate `entry.png` without writing.
+- `python3 main.py --self-test` — run the full pipeline twice and
+  confirm both outputs are byte-identical.
+- `python3 main.py --version` — print the version string.
 
 ## Sources
 
-Every story is dated Saturday 28 November 2026 and comes from a
-primary or wire source: Reuters, AP, AFP, BBC, CNA, USGS, and official
-announcements, among others. Claims that could not be verified are
-labelled REPORTED, not stated as fact.
+All 41 stories are dated Saturday 28 November 2026 and come from
+Reuters, AP, AFP, BBC, CNA, Yonhap, USGS, FDC, Adobe Analytics, CEC
+and other named outlets listed on the page itself. Every scene carries
+its source badge: OFFICIAL (confirmed by an official source),
+CONFIRMED (confirmed by a trusted source), REPORTED (media report) or
+ONGOING (still developing).
 
-## Determinism
+The date-check strip at the bottom of the page names nine stories that
+look like 28 November news but are not — the Ibiza tanker (26 Nov),
+the Canary migrant boat (27 Nov), the El Niño floods (26–27 Nov), the
+German €556bn budget (27 Nov), the Kenya verdict (27 Nov), Canada
+Bill 21 (27 Nov), the Norse Atlantic bankruptcy (27 Nov), the EU
+budget summit (27 Nov) and the Kuwait drone claim (26 Nov) — each with
+its real date, verified against its source.
 
-The program is deterministic and offline: no network, no clock, no
-temporary files. The same `entry.png` always produces the same output
-bytes, and `main.py --self-test` proves it by running the full
-pipeline twice and comparing the results byte for byte.
+## Verification
+
+To verify the entry without writing anything:
+
+```sh
+python3 main.py --check
+python3 main.py --self-test
+```
+
+`--check` reports the image dimensions and size. `--self-test`
+writes the output twice and confirms both runs are byte-identical.
+The entry image itself can be checked with:
+
+```sh
+sha256sum entry.png
+```
+
+The expected hash is
+`e3e090aa8a8a8b110c4088d71712810b919320d635c212b6205cab26623a8c8c`.

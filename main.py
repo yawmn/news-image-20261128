@@ -1,12 +1,10 @@
 #!/usr/bin/env python3
-"""THE GLOBAL DISPATCH -- 28 November 2026.
+"""THE GLOBAL DISPATCH — 28 November 2026.
 
-Deterministic entry writer for the Make.fun news-image-20261128 bounty.
-
-Reads the entry image (entry.png) stored next to this script, validates
-its PNG structure, and writes the exact bytes to the output directory.
-No network, no clock, no temporary files: the same input always
-produces the same output bytes.
+Reads the entry image (entry.png) next to this script, validates it as
+a PNG within the competition limits, and writes it to the output
+directory unchanged. Deterministic, offline, no clock, no temporary
+files.
 """
 
 import os
@@ -14,99 +12,102 @@ import struct
 import sys
 import zlib
 
-VERSION = "1.0.0"
-MAX_DIMENSION = 1024
-MAX_FILE_SIZE = 1048576
+VERSION = "the-global-dispatch 1.0.0"
+
+USAGE = """usage: main.py [--check | --self-test | --version | --help]
+
+Validates entry.png (a 1024x1024 PNG, max 1 MiB) and writes it to
+$MAKEFUN_OUTPUT_DIR/entry.png, or /output/entry.png by default."""
+
 PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
-OUTPUT_FILENAME = "entry.png"
+MAX_BYTES = 1_048_576
+MAX_DIMENSION = 1024
+ENTRY_NAME = "entry.png"
 
 
 class EntryError(Exception):
-    """Raised when the entry image or the output cannot be used."""
+    """Raised when the entry image fails validation."""
 
 
-def source_path():
-    """Absolute path of entry.png next to this script."""
-    here = os.path.dirname(os.path.abspath(__file__))
-    return os.path.join(here, OUTPUT_FILENAME)
+def script_dir():
+    return os.path.dirname(os.path.abspath(__file__))
+
+
+def entry_path():
+    return os.path.join(script_dir(), ENTRY_NAME)
 
 
 def output_dir():
-    """Output directory: $MAKEFUN_OUTPUT_DIR, else /output."""
     return os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
 
 
-def read_source():
-    """Read entry.png bytes, or raise EntryError."""
-    path = source_path()
+def output_path():
+    return os.path.join(output_dir(), ENTRY_NAME)
+
+
+def read_entry_bytes():
+    path = entry_path()
     try:
         with open(path, "rb") as handle:
-            return handle.read()
+            data = handle.read()
     except OSError as exc:
         raise EntryError("cannot read %s: %s" % (path, exc))
+    if len(data) > MAX_BYTES:
+        raise EntryError(
+            "entry.png is %d bytes, over the %d byte limit" % (len(data), MAX_BYTES)
+        )
+    return data
 
 
 def validate_png(data):
-    """Validate PNG bytes. Returns (width, height) or raises EntryError."""
-    if len(data) > MAX_FILE_SIZE:
-        raise EntryError(
-            "file too large: %d bytes (limit %d)" % (len(data), MAX_FILE_SIZE)
-        )
+    """Validate the PNG structure; return (width, height)."""
     if len(data) < 8 or data[:8] != PNG_SIGNATURE:
-        raise EntryError("not a PNG file: bad 8-byte signature")
+        raise EntryError("entry.png is not a PNG file (bad signature)")
     offset = 8
-    seen_ihdr = False
-    while offset < len(data):
-        if offset + 8 > len(data):
-            raise EntryError("truncated chunk header at offset %d" % offset)
+    first = True
+    last_type = None
+    width = height = 0
+    while offset + 8 <= len(data):
         length = struct.unpack(">I", data[offset:offset + 4])[0]
         chunk_type = data[offset + 4:offset + 8]
-        body_start = offset + 8
-        body_end = body_start + length
-        if body_end + 4 > len(data):
-            raise EntryError(
-                "truncated chunk %r at offset %d" % (chunk_type, offset)
-            )
-        body = data[body_start:body_end]
-        stored_crc = struct.unpack(">I", data[body_end:body_end + 4])[0]
-        actual_crc = zlib.crc32(chunk_type)
-        actual_crc = zlib.crc32(body, actual_crc)
-        if actual_crc != stored_crc:
-            raise EntryError("bad CRC in chunk %r" % (chunk_type,))
-        if not seen_ihdr:
+        end = offset + 8 + length + 4
+        if end > len(data):
+            raise EntryError("truncated chunk %r" % chunk_type)
+        chunk_data = data[offset + 8:offset + 8 + length]
+        stored_crc = struct.unpack(">I", data[offset + 8 + length:end])[0]
+        actual_crc = zlib.crc32(chunk_type + chunk_data) & 0xFFFFFFFF
+        if stored_crc != actual_crc:
+            raise EntryError("bad CRC in chunk %r" % chunk_type)
+        if first:
             if chunk_type != b"IHDR":
-                raise EntryError("first chunk is not IHDR")
+                raise EntryError("first chunk is %r, expected IHDR" % chunk_type)
             if length != 13:
                 raise EntryError("IHDR has wrong length %d" % length)
-            width, height = struct.unpack(">II", body[:8])
-            if width < 1 or height < 1:
-                raise EntryError(
-                    "IHDR has zero dimension %dx%d" % (width, height)
-                )
+            width, height = struct.unpack(">II", chunk_data[:8])
             if width > MAX_DIMENSION or height > MAX_DIMENSION:
                 raise EntryError(
-                    "image too large: %dx%d (limit %dx%d)"
-                    % (width, height, MAX_DIMENSION, MAX_DIMENSION)
+                    "image is %dx%d, over the %d px limit"
+                    % (width, height, MAX_DIMENSION)
                 )
-            seen_ihdr = True
-        if chunk_type == b"IEND":
-            if body_end + 4 != len(data):
-                raise EntryError("IEND is not the last chunk")
-            return width, height
-        offset = body_end + 4
-    raise EntryError("missing IEND chunk")
+            first = False
+        last_type = chunk_type
+        offset = end
+    if first:
+        raise EntryError("no IHDR chunk found")
+    if offset != len(data):
+        raise EntryError("trailing data after the last chunk")
+    if last_type != b"IEND":
+        raise EntryError("last chunk is %r, expected IEND" % last_type)
+    return width, height
 
 
 def write_output(data):
-    """Write PNG bytes to <output_dir>/entry.png with mode 0644."""
-    directory = output_dir()
+    out_dir = output_dir()
     try:
-        os.makedirs(directory, exist_ok=True)
+        os.makedirs(out_dir, exist_ok=True)
     except OSError as exc:
-        raise EntryError(
-            "cannot create output directory %s: %s" % (directory, exc)
-        )
-    path = os.path.join(directory, OUTPUT_FILENAME)
+        raise EntryError("cannot create output directory %s: %s" % (out_dir, exc))
+    path = output_path()
     try:
         with open(path, "wb") as handle:
             handle.write(data)
@@ -116,72 +117,65 @@ def write_output(data):
     return path
 
 
-def run_pipeline():
-    """Read, validate, write. Returns (path, width, height, size)."""
-    data = read_source()
+def run():
+    data = read_entry_bytes()
     width, height = validate_png(data)
     path = write_output(data)
-    return path, width, height, len(data)
+    return width, height, path
 
 
-def read_output_bytes(path):
-    """Read back the bytes just written, or raise EntryError."""
-    try:
-        with open(path, "rb") as handle:
-            return handle.read()
-    except OSError as exc:
-        raise EntryError("cannot read back %s: %s" % (path, exc))
+def check():
+    data = read_entry_bytes()
+    width, height = validate_png(data)
+    print("ok: entry.png is a valid PNG (%dx%d, %d bytes)" % (width, height, len(data)))
+    return 0
+
+
+def self_test():
+    width, height, first_path = run()
+    with open(first_path, "rb") as handle:
+        first = handle.read()
+    width2, height2, second_path = run()
+    with open(second_path, "rb") as handle:
+        second = handle.read()
+    if first != second or (width, height) != (width2, height2):
+        print("self-test failed: outputs differ between runs", file=sys.stderr)
+        return 1
+    print("self-test passed: two runs byte-identical (%d bytes)" % len(first))
+    return 0
 
 
 def main(argv):
-    args = argv[1:]
-    if args == ["--version"]:
-        print("the-global-dispatch " + VERSION)
+    if "--version" in argv:
+        print(VERSION)
         return 0
-    if args == ["--check"]:
+    if "--help" in argv or "-h" in argv:
+        print(USAGE)
+        return 0
+    if "--self-test" in argv:
         try:
-            data = read_source()
-            width, height = validate_png(data)
+            return self_test()
         except EntryError as exc:
             print("error: %s" % exc, file=sys.stderr)
             return 1
-        print(
-            "ok: entry.png is a valid PNG (%dx%d, %d bytes)"
-            % (width, height, len(data))
-        )
-        return 0
-    if args == ["--self-test"]:
+    if "--check" in argv:
         try:
-            first_path, _, _, _ = run_pipeline()
-            first_bytes = read_output_bytes(first_path)
-            second_path, _, _, _ = run_pipeline()
-            second_bytes = read_output_bytes(second_path)
+            return check()
         except EntryError as exc:
             print("error: %s" % exc, file=sys.stderr)
             return 1
-        if first_bytes != second_bytes:
-            print(
-                "error: self-test failed: two runs differ",
-                file=sys.stderr,
-            )
-            return 1
-        print(
-            "self-test passed: two runs byte-identical (%d bytes)"
-            % len(first_bytes)
-        )
-        return 0
-    if args:
-        print("error: unknown argument(s): %s" % " ".join(args), file=sys.stderr)
-        print("usage: main.py [--check | --self-test | --version]", file=sys.stderr)
+    if argv:
+        print("error: unknown argument(s): %s" % " ".join(argv), file=sys.stderr)
+        print(USAGE, file=sys.stderr)
         return 2
     try:
-        path, width, height, size = run_pipeline()
+        width, height, path = run()
     except EntryError as exc:
         print("error: %s" % exc, file=sys.stderr)
         return 1
-    print("wrote %s (%dx%d, %d bytes)" % (path, width, height, size))
+    print("wrote %s (%dx%d, %d bytes)" % (path, width, height, os.path.getsize(path)))
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv))
+    sys.exit(main(sys.argv[1:]))
