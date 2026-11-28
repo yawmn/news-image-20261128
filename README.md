@@ -1,5 +1,11 @@
 # THE GLOBAL DISPATCH — 28 November 2026
 
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/yawmn/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/yawmn/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+
+[View this entry on make.fun — news-image-20261128 bounty](https://make.fun/bounty/news-image-20261128)
+
 A one-page illustrated newspaper summarising the world news of
 Saturday 28 November 2026: **41 stories, 10 regions, 13 scenes**,
 with a world map, a two-column index of the remaining stories, and a
