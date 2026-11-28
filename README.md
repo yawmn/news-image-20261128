@@ -12,7 +12,7 @@ competition "Sum up 28 November's world news in one image".
 
 ## What is on the page
 
-- **36 stories · 10 regions · 13 scenes** — every story happened or was first
+- **41 stories · 10 regions · 13 scenes** — every story happened or was first
   reported on Saturday 28 November 2026, verified against its source.
 - **Three leads:** a school blast in Kunar kills 10, most of them children,
   and wounds 110; Taiwan's opposition holds Taipei 12–9 in the local
@@ -26,8 +26,12 @@ competition "Sum up 28 November's world news in one image".
   the biggest US bank failure since 2024 ($5.9bn assets, $1.83bn fund cost);
   Taiwan votes yes to nuclear power (62%, 7.43m votes); France marches
   shrink to 44,500.
-- **23 more stories** in the ALSO column, from the US disabling a ship
-  breaching the Iran blockade to the Supreme Court weighing AR-15 bans.
+- **28 more stories** in the ALSO column, from the US disabling a ship
+  breaching the Iran blockade to Paderborn thrashing Schalke 8–1 —
+  including the World Chess Championship Game 4 draw (Gukesh–Sindarov
+  2–2), Palmeiras winning the Libertadores 1–0, the Kenya eCitizen data
+  leak affecting 32.1m people, George Russell's Qatar GP pole (1:21.695)
+  and Paderborn's 8–1 win over Schalke.
 - **A world map** with numbered pins 1–13, one per scene (Taipei pinned
   twice — local elections and the nuclear referendum — with SPREAD dots
   moved to open sea and leader lines to the true place), and a date-check box
@@ -52,8 +56,9 @@ deterministic: two runs produce byte-identical output.
 
 ## Sources
 
-Reuters, AP, AFP, BBC, CNA, Yonhap, USGS, FDIC, Adobe Analytics, CEC, and
-the outlets named on the page and in `traceability-ledger.json`.
+Reuters, AP, AFP, BBC, CNA, Yonhap, USGS, FDIC, Adobe Analytics, CEC,
+Chess.com, CONMEBOL, TechMoran, and the outlets named on the page and in
+`traceability-ledger.json`.
 
 ## License
 

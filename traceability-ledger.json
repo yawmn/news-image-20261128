@@ -3,7 +3,7 @@
  "bounty_url": "https://make.fun/bounty/news-image-20261128",
  "date": "2026-11-28",
  "frozen": true,
- "frozen_note": "Frozen 29 Nov 2026 after strict date-gate audit (19 DATE cuts, 2 scene swaps) plus 12 refill stories added as recorded swaps (ids 45-56, strict gate, direct URLs). Total 24 -> 36 stories, 10 regions. Refill note: region counts recomputed by script; refill report claimed N. America 4 — actual is 3 (R-01, R-03, R-12); script total governs.",
+ "frozen_note": "Frozen 29 Nov 2026 after strict date-gate audit (19 DATE cuts, 2 scene swaps) plus 12 refill stories added as recorded swaps (ids 45-56, strict gate, direct URLs). Total 24 -> 36 stories, 10 regions. Refill note: region counts recomputed by script; refill report claimed N. America 4 — actual is 3 (R-01, R-03, R-12); script total governs. Refill2 (rebuild #3, 29 Nov 2026): +5 stories (ids 57-61, strict gate, direct URLs, coordinator-verified fresh) as recorded swaps. Total 36 -> 41 stories, 10 regions. Region classification: chess (Geneva) + F1 (Lusail) counted as World (world championships), not venue regions.",
  "rejected": [
   {
    "detail": "Event early hours Thu 26 Nov (Reuters 26 Nov); oneturn digest re-reported as 28 Nov. Demoted from included #21 this ledger; see swaps. Verified against 27 Nov draft stories.md line 15 and its DATE CHECK strip.",
@@ -266,18 +266,18 @@
  ],
  "rollup": {
   "regions": {
-   "Africa": 1,
+   "Africa": 2,
    "E. Asia": 4,
    "E. Europe": 2,
-   "Latin Am.": 3,
+   "Latin Am.": 4,
    "Middle East": 7,
    "N. America": 7,
    "S. Asia": 2,
    "SE Asia": 4,
-   "W. Europe": 5,
-   "World": 1
+   "W. Europe": 6,
+   "World": 3
   },
-  "total_stories": 36,
+  "total_stories": 41,
   "region_count": 10,
   "scenes": 13
  },
@@ -306,11 +306,11 @@
    "wire"
   ],
   "counts": {
-   "wire": 20,
-   "national": 7,
-   "primary": 5,
    "digest": 2,
-   "specialist": 2
+   "national": 7,
+   "primary": 6,
+   "specialist": 4,
+   "wire": 22
   },
   "distinct": 5
  },
@@ -819,6 +819,76 @@
    "source_family": "wire",
    "image_location": "Newtown, Connecticut, USA",
    "scene": null
+  },
+  {
+   "id": 57,
+   "headline": "Gukesh–Sindarov draw Game 4, 2–2",
+   "source_url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4",
+   "event_date": "2026-11-28",
+   "pub_date": "2026-11-28",
+   "facts": "Defending champion Gukesh Dommaraju (White) and challenger Javokhir Sindarov drew Game 4 of the FIDE World Championship 2026 in Geneva on Saturday — a fourth straight draw, level at 2–2 with 10 games to go. Gukesh surprised with 5.Be2 and 9.Qb1 against Sindarov's Petroff Defence; Sindarov held and Gukesh claimed the draw by threefold repetition on move 34. The 14-game match goes to the first to 7.5 points; prize fund $2.5m.",
+   "verification": "Chess.com, page opened and read 28 Nov 22:21 UTC: 'it was ultimately Gukesh who claimed a fourth draw in a row on move 34. The score in the Salesforce FIDE World Championship 2026 is now level at 2-2 with 10 games to go.' Game 5 starts Sunday 29 Nov, so Game 4 was played Saturday 28 Nov. Corroborated by ChessBase India ('Game 4 ends in a draw, score level at 2-2'). Venue: Fondation Martin Bodmer, Cologny, Geneva. Coordinator verified fresh 29 Nov via browser.open.",
+   "confidence": "CONFIRMED",
+   "region": "World",
+   "source_family": "specialist",
+   "image_location": "Geneva, Switzerland",
+   "scene": null
+  },
+  {
+   "id": 58,
+   "headline": "Palmeiras win Libertadores 1–0",
+   "source_url": "https://www.instagram.com/p/DgTSU2Thgav/",
+   "event_date": "2026-11-28",
+   "pub_date": "2026-11-28",
+   "facts": "Palmeiras beat Estudiantes de La Plata 1–0 in the Copa Libertadores final at Estadio Centenario, Montevideo, on Saturday. Ramón Sosa scored the only goal in the 52nd minute; the first half was 0–0. It is Palmeiras' fourth Libertadores title (1999, 2020, 2021, 2026).",
+   "verification": "CONMEBOL Libertadores official post (primary), 28 Nov 2026: result graphic 'Palmeiras 1-0 EDLP, R. Sosa 52'''. Corroborated by Elbotola match page opened directly 28 Nov 22:22 UTC ('November 28, 2026 - 20:00 ... Full time (1 - 0)', Estadio Centenario, referee Jesús Valenzuela) and Transfermarkt/OneFootball (Sosa 52'). Note: one YouTube recap says 51'; 52' used as in the official CONMEBOL graphic, Transfermarkt and OneFootball. Coordinator verified fresh 29 Nov via search.",
+   "confidence": "CONFIRMED",
+   "region": "Latin Am.",
+   "source_family": "primary",
+   "image_location": "Estadio Centenario, Montevideo, Uruguay",
+   "scene": null
+  },
+  {
+   "id": 59,
+   "headline": "Kenya eCitizen leak hits 32.1m",
+   "source_url": "https://techmoran.com/2026/11/28/ecitizen-data-leak-threatens-privacy-of-32-million-kenyans/",
+   "event_date": "2026-11-28",
+   "pub_date": "2026-11-28",
+   "facts": "Hackers began leaking data allegedly stolen from Kenya's eCitizen digital-services platform, and the Daily Nation reported on Saturday that files it examined showed unauthorised access to records of 32,128,394 Kenyans — including ID numbers, passport copies, fingerprints, photos, tax numbers and digital health identifiers. The ByteToBreach group claims it stole 740 GB. The government has yet to confirm the scale of the breach; platform operator ECS denied a breach on Saturday.",
+   "verification": "TechMoran, page opened and read 28 Nov 22:21 UTC, published 2026-11-28T05:57:00+00:00: 'The Daily Nation reported on Saturday that files it examined indicated unauthorized access to records belonging to 32,128,394 Kenyans.' Also: 'The government has yet to confirm the scale of the breach.' First flagged on an underground forum 22 Nov; the 28 Nov event is the Nation report + start of leaking — hence REPORTED, not CONFIRMED. Coordinator verified fresh 29 Nov via browser.open.",
+   "confidence": "REPORTED",
+   "region": "Africa",
+   "source_family": "specialist",
+   "image_location": "Nairobi, Kenya",
+   "scene": null
+  },
+  {
+   "id": 60,
+   "headline": "Russell takes Qatar pole, 1:21.695",
+   "source_url": "https://www.reuters.com/sports/formula1/russell-takes-qatar-pole-ahead-antonelli-2026-11-28/",
+   "event_date": "2026-11-28",
+   "pub_date": "2026-11-28",
+   "facts": "George Russell (Mercedes) took pole position for the Qatar Grand Prix at Lusail on Saturday with 1:21.695, 0.128 seconds ahead of teammate Kimi Antonelli (1:21.823) — Mercedes locking out the front row. Newly crowned champion Antonelli had been fastest in all three practice sessions; Lando Norris was third, Oscar Piastri fourth. It is Russell's sixth pole of the season. The race is Sunday 29 Nov.",
+   "verification": "Reuters, URL slug dated 2026-11-28, page opened 28 Nov 19:22 UTC: 'George Russell found speed when it mattered to beat Mercedes teammate Kimi Antonelli to pole position at the Qatar Grand Prix on Saturday... Russell was 0.128 seconds quicker as Mercedes locked out the front row at the Lusail circuit.' Times 1:21.695 / 1:21.823 corroborated by Formula1.com and FIA (28 Nov). Coordinator verified fresh 29 Nov via browser.open + search.",
+   "confidence": "CONFIRMED",
+   "region": "World",
+   "source_family": "wire",
+   "image_location": "Lusail International Circuit, Doha, Qatar",
+   "scene": null
+  },
+  {
+   "id": 61,
+   "headline": "Paderborn thrash Schalke 8–1",
+   "source_url": "https://www.tsn.ca/soccer/bundesliga/article/bayern-overcomes-injuries-red-card-to-stay-unbeaten-in-bundesliga-rayo-shines-in-spain/",
+   "event_date": "2026-11-28",
+   "pub_date": "2026-11-28",
+   "facts": "Paderborn defeated Schalke 8–1 in the Bundesliga on Saturday — Paderborn's biggest-ever Bundesliga victory.",
+   "verification": "AP via TSN, page opened and read 28 Nov 22:21 UTC, published 2026-11-28T16:52:12Z: 'Paderborn defeated Schalke 8-1 for its biggest-ever Bundesliga victory.' Corroborated by LiveScore (FT Paderborn 8–1 Schalke, 28 Nov). Coordinator verified fresh 29 Nov via browser.open. Note: Marius Bülter's hat-trick in the same AP roundup was for Cologne (5–0 vs Elversberg), NOT Paderborn — not used.",
+   "confidence": "CONFIRMED",
+   "region": "W. Europe",
+   "source_family": "wire",
+   "image_location": "Paderborn, Germany",
+   "scene": null
   }
  ],
  "swaps": [
@@ -1077,6 +1147,46 @@
    "in_headline": "Supreme Court to weigh AR-15 bans in December hearing",
    "reason": "REFILL — strict-gate research 29 Nov (refill-28nov.md); event/first-pub 28 Nov with direct source URL.",
    "url": "https://www.reuters.com/legal/government/years-after-sandy-hook-massacre-us-supreme-court-case-targets-assault-weapons-2026-11-28/"
+  },
+  {
+   "out_id": null,
+   "out_headline": null,
+   "in_id": 57,
+   "in_headline": "Gukesh–Sindarov draw Game 4, 2–2",
+   "reason": "REFILL2 (rebuild #3) — new 28 Nov story, strict gate, direct URL, coordinator-verified fresh 29 Nov. Region World, specialist, CONFIRMED.",
+   "url": "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4"
+  },
+  {
+   "out_id": null,
+   "out_headline": null,
+   "in_id": 58,
+   "in_headline": "Palmeiras win Libertadores 1–0",
+   "reason": "REFILL2 (rebuild #3) — new 28 Nov story, strict gate, direct URL, coordinator-verified fresh 29 Nov. Region Latin Am., primary, CONFIRMED.",
+   "url": "https://www.instagram.com/p/DgTSU2Thgav/"
+  },
+  {
+   "out_id": null,
+   "out_headline": null,
+   "in_id": 59,
+   "in_headline": "Kenya eCitizen leak hits 32.1m",
+   "reason": "REFILL2 (rebuild #3) — new 28 Nov story, strict gate, direct URL, coordinator-verified fresh 29 Nov. Region Africa, specialist, REPORTED.",
+   "url": "https://techmoran.com/2026/11/28/ecitizen-data-leak-threatens-privacy-of-32-million-kenyans/"
+  },
+  {
+   "out_id": null,
+   "out_headline": null,
+   "in_id": 60,
+   "in_headline": "Russell takes Qatar pole, 1:21.695",
+   "reason": "REFILL2 (rebuild #3) — new 28 Nov story, strict gate, direct URL, coordinator-verified fresh 29 Nov. Region World, wire, CONFIRMED.",
+   "url": "https://www.reuters.com/sports/formula1/russell-takes-qatar-pole-ahead-antonelli-2026-11-28/"
+  },
+  {
+   "out_id": null,
+   "out_headline": null,
+   "in_id": 61,
+   "in_headline": "Paderborn thrash Schalke 8–1",
+   "reason": "REFILL2 (rebuild #3) — new 28 Nov story, strict gate, direct URL, coordinator-verified fresh 29 Nov. Region W. Europe, wire, CONFIRMED.",
+   "url": "https://www.tsn.ca/soccer/bundesliga/article/bayern-overcomes-injuries-red-card-to-stay-unbeaten-in-bundesliga-rayo-shines-in-spain/"
   }
  ],
  "title": "Sum up 28 November's world news in one image"
